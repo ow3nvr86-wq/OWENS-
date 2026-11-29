@@ -1,919 +1,1785 @@
 {
- "title": "Movies in a Minute: Interstellar",
+ "title": "Interstellar in a Minute",
  "fps": 60,
- "tail": 1.2,
  "charStyle": "rc",
  "sprites": "props",
  "features": {
   "depth": true,
   "motionBlur": true,
   "rigV2": true,
-  "lipSync": true,
+  "lipSync": false,
   "crowdFX": true
  },
  "motion_blur": {
   "samples": 8,
   "shutter": 0.5
  },
- "caption_y": 0.765,
+ "caption_y": 0.68,
  "caption_case": "lower",
  "caption_size": 78,
- "grade": "brightness(1.02) saturate(1.06) contrast(1.04)",
- "thumbnail_cue": 27.737999999999996,
+ "caption_swaps": {
+  "twenty-three": "23",
+  "ex-nasa": "ex-nasa"
+ },
+ "grade": "brightness(1.12) saturate(1.3) contrast(1.06)",
+ "thumbnail_cue": "wave",
+ "tail": 0.6,
  "music": {
-  "level_db": -24,
-  "segments": [
-   {
-    "style": "cosmic",
-    "bpm": 72,
-    "fadeIn": 0.8,
-    "fadeOut": 0.4,
-    "from": 0.0,
-    "to": 26.309
-   },
-   {
-    "style": "dread",
-    "bpm": 76,
-    "fadeIn": 0.3,
-    "fadeOut": 0.4,
-    "from": 26.309,
-    "to": 35.77
-   },
-   {
-    "style": "cosmic",
-    "bpm": 72,
-    "fadeIn": 0.4,
-    "fadeOut": 0.3,
-    "from": 35.77,
-    "to": 46.455
-   },
-   {
-    "style": "reveal",
-    "bpm": 90,
-    "fadeIn": 0.2,
-    "fadeOut": 0.4,
-    "from": 46.455,
-    "to": 49.09
-   },
-   {
-    "style": "cosmic",
-    "bpm": 80,
-    "fadeIn": 0.4,
-    "fadeOut": 1.5,
-    "from": 49.09,
-    "to": 59.599000000000004
-   }
-  ]
+  "style": "cosmic",
+  "level_db": -24
  },
  "cast": {
-  "cobb": {
-   "costume": "suit_navy",
-   "mood": "neutral",
-   "hair": "#4a3426"
+  "cooper": {
+   "costume": "workshirt_blue",
+   "hat": "cap",
+   "hair": "#5a3a22",
+   "mood": "neutral"
+  },
+  "cooperS": {
+   "costume": "space_white",
+   "hat": "space_helmet",
+   "hair": "#5a3a22",
+   "mood": "neutral"
+  },
+  "cooperX": {
+   "costume": "space_white",
+   "hair": "#5a3a22",
+   "mood": "neutral"
+  },
+  "cooperG": {
+   "costume": "workshirt_blue",
+   "hair": "#6a4a32",
+   "mood": "neutral"
+  },
+  "murphK": {
+   "costume": "kid_yellow",
+   "hairLong": "#7a4a2a",
+   "hair": "#7a4a2a",
+   "mood": "neutral"
+  },
+  "murphA": {
+   "costume": "cardigan_green",
+   "hairLong": "#8a4a2a",
+   "hair": "#8a4a2a",
+   "mood": "neutral"
+  },
+  "murphO": {
+   "costume": "gown_blue",
+   "hairLong": "#ebe8e2",
+   "hair": "#ebe8e2",
+   "mood": "neutral"
+  },
+  "brand": {
+   "costume": "space_white_b",
+   "hat": "space_helmet",
+   "hairLong": "#b88a50",
+   "hair": "#b88a50",
+   "mood": "neutral"
+  },
+  "brandX": {
+   "costume": "space_white_b",
+   "hairLong": "#b88a50",
+   "hair": "#b88a50",
+   "mood": "neutral"
+  },
+  "doyle": {
+   "costume": "space_white_b",
+   "hat": "space_helmet",
+   "hair": "#2a1a10",
+   "mood": "neutral"
+  },
+  "mann": {
+   "costume": "space_white",
+   "hat": "space_helmet",
+   "hair": "#a8a296",
+   "facial": "beard",
+   "mood": "smug"
+  },
+  "prof": {
+   "costume": "suit_grey",
+   "hair": "#e6e3dc",
+   "facial": "moustache",
+   "mood": "neutral"
   }
  },
  "scenes": [
   {
    "cue": "To",
-   "bgseq": {
-    "dir": "oneshot"
+   "loc": "i_porch",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "murph",
+     "cast": "murphK",
+     "x": 0.27,
+     "y": 0.97,
+     "scale": 1.25,
+     "z": "fg",
+     "mood": "worried",
+     "lookAt": "cooper",
+     "keys": [
+      {
+       "cue": "leave",
+       "mood": "sad"
+      }
+     ]
+    },
+    {
+     "id": "cooper",
+     "cast": "cooper",
+     "x": 0.68,
+     "y": 0.887,
+     "scale": 2.0,
+     "z": "fg",
+     "flip": true,
+     "mood": "sad",
+     "lookAt": "camera",
+     "keys": [
+      {
+       "cue": "daughter",
+       "lookAt": "murph"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "card",
+     "at": 0.15,
+     "text": "Interstellar (2014)",
+     "y": 0.13,
+     "x": 0.5,
+     "size": 88,
+     "rot": -0.035,
+     "z": "screen",
+     "dur": 2.75
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.0,
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "cue": "He promised",
+   "loc": "i_porch",
+   "camera": {
+    "move": "push",
+    "amount": 1.2,
+    "focus": [
+     0.5,
+     0.38
+    ]
    },
    "transition": "cut",
    "characters": [
     {
      "id": "cooper",
-     "cast": "cobb",
-     "track": "cooper",
-     "ghost": true,
-     "size": 1.0
-    },
+     "cast": "cooper",
+     "x": 0.5,
+     "y": 0.985,
+     "scale": 2.4,
+     "z": "fg",
+     "mood": "determined",
+     "lookAt": "camera",
+     "keys": [
+      {
+       "cue": "back",
+       "mood": "happy"
+      }
+     ]
+    }
+   ],
+   "sfx": [
     {
-     "id": "murphK",
-     "cast": "cobb",
-     "track": "murphK",
-     "ghost": true,
-     "size": 0.72
-    },
+     "type": "ting",
+     "at": "back",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "cue": "Earth",
+   "loc": "i_corn",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "whip",
+   "characters": [
     {
-     "id": "brandP",
-     "cast": "cobb",
-     "track": "brandP",
-     "ghost": true,
-     "size": 0.97
-    },
+     "id": "cooper",
+     "cast": "cooper",
+     "x": 0.52,
+     "y": 0.95,
+     "scale": 1.0,
+     "z": "fg",
+     "mood": "worried",
+     "lookAt": "up",
+     "keys": [
+      {
+       "cue": "dying",
+       "mood": "sad",
+       "lookAt": "camera"
+      }
+     ]
+    }
+   ],
+   "sfx": [
     {
-     "id": "amelia",
-     "cast": "cobb",
-     "track": "amelia",
-     "ghost": true,
-     "size": 0.94
-    },
+     "type": "whoosh",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "cue": "dust",
+   "loc": "i_corn",
+   "camera": {
+    "move": "punch",
+    "amount": 0.5,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut",
+   "characters": [
     {
-     "id": "doyle",
-     "cast": "cobb",
-     "track": "doyle",
-     "ghost": true,
-     "size": 1.0
-    },
+     "id": "cooper",
+     "cast": "cooper",
+     "x": 0.15,
+     "y": 0.97,
+     "scale": 1.1,
+     "z": "fg",
+     "action": "run",
+     "mood": "scared",
+     "move": {
+      "x": 0.85,
+      "to": "failing",
+      "from": 0
+     }
+    }
+   ],
+   "sfx": [
     {
-     "id": "mann",
-     "cast": "cobb",
-     "track": "mann",
-     "ghost": true,
-     "size": 1.0
-    },
+     "type": "whoosh",
+     "at": "storms",
+     "gain": 0.7
+    }
+   ]
+  },
+  {
+   "cue": "failing",
+   "loc": "i_corn",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "transition": "cut",
+   "characters": [
     {
-     "id": "cooperS",
-     "cast": "cobb",
-     "track": "cooperS",
-     "ghost": true,
-     "size": 1.0
-    },
+     "id": "cooper",
+     "cast": "cooper",
+     "x": 0.5,
+     "y": 0.932,
+     "scale": 2.1,
+     "z": "fg",
+     "action": "shrug",
+     "mood": "sad",
+     "lookAt": "down"
+    }
+   ],
+   "sfx": [
     {
-     "id": "murphA",
-     "cast": "cobb",
-     "track": "murphA",
-     "ghost": true,
-     "size": 0.94
-    },
+     "type": "gulp",
+     "at": "crops",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "cue": "Cooper",
+   "loc": "i_porch",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "transition": "cut",
+   "characters": [
     {
-     "id": "murphO",
-     "cast": "cobb",
-     "track": "murphO",
-     "ghost": true,
-     "size": 0.4
-    },
-    {
-     "id": "murphOH",
-     "cast": "cobb",
-     "track": "murphOH",
-     "ghost": true,
-     "size": 0.2
+     "id": "cooper",
+     "cast": "cooper",
+     "x": 0.5,
+     "y": 0.976,
+     "scale": 2.2,
+     "z": "fg",
+     "action": "crossed",
+     "mood": "smug",
+     "lookAt": "camera",
+     "keys": [
+      {
+       "cue": "ex-NASA",
+       "action": "present",
+       "mood": "determined",
+       "lookAt": "right"
+      }
+     ]
     }
    ],
    "fx": [
     {
-     "type": "callout",
-     "at": 0.2,
-     "dur": 1.7,
+     "type": "card",
+     "at": "Cooper",
+     "text": "Cooper",
+     "y": 0.13,
      "x": 0.5,
-     "y": 0.17,
-     "text": "INTERSTELLAR",
-     "sub": "(2014)",
-     "size": 80,
-     "edge": "#8ac8ff"
+     "size": 100,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "finds",
+     "sub": "farmer + ex-NASA pilot"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop",
+     "at": "Cooper",
+     "gain": 0.5
     },
     {
-     "type": "tag",
-     "at": 1.3599999999999999,
-     "untilAt": 3.06,
-     "of": "murphK",
-     "text": "MURPH",
-     "bg": "#a8e07a"
-    },
+     "type": "ting",
+     "at": "ex-NASA",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "cue": "finds",
+   "loc": "i_bedroom",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.75
+    ]
+   },
+   "transition": "whip",
+   "characters": [
     {
-     "type": "tag",
-     "at": 3.06,
-     "untilAt": 4.513,
-     "of": "cooper",
-     "text": "COOPER",
-     "bg": "#8ab4ff"
-    },
-    {
-     "type": "callout",
-     "at": 5.220000000000001,
-     "dur": 1.0,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "EARTH IS DYING",
-     "size": 78,
-     "edge": "#ffb86a"
-    },
-    {
-     "type": "callout",
-     "at": 6.3100000000000005,
-     "dur": 1.7,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "DUST STORMS",
-     "sub": "FAILING CROPS",
-     "size": 80,
-     "edge": "#e0a060"
-    },
-    {
-     "type": "speedlines",
-     "at": 7.83,
-     "dur": 0.6,
-     "x": 0.5,
-     "y": 0.5
-    },
-    {
-     "type": "tag",
-     "at": 8.28,
-     "untilAt": 10.38,
-     "of": "cooper",
-     "text": "COOPER",
-     "bg": "#8ab4ff"
-    },
-    {
-     "type": "callout",
-     "at": 9.309999999999999,
-     "dur": 1.1,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "EX-NASA PILOT",
-     "sub": "NOW A FARMER",
-     "size": 76,
-     "edge": "#7ac8ff"
-    },
-    {
-     "type": "speedlines",
-     "at": 10.48,
-     "dur": 0.7,
-     "x": 0.5,
-     "y": 0.5
-    },
-    {
-     "type": "callout",
-     "at": 10.91,
-     "dur": 1.6,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "A CODE IN THE DUST",
-     "size": 70,
-     "edge": "#ffc23a"
-    },
-    {
-     "type": "tag",
-     "at": 12.200000000000001,
-     "untilAt": 13.629,
-     "of": "murphK",
-     "text": "MURPH",
-     "bg": "#a8e07a"
-    },
-    {
-     "type": "callout",
-     "at": 14.269,
-     "dur": 0.9,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "\"A GHOST\"",
-     "size": 84,
-     "edge": "#c8a0ff"
-    },
-    {
-     "type": "speedlines",
-     "at": 15.279,
-     "dur": 1.2,
-     "x": 0.5,
-     "y": 0.5
-    },
-    {
-     "type": "callout",
-     "at": 15.799,
-     "dur": 1.3,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "SECRET NASA BASE",
-     "size": 74,
-     "edge": "#7ac8ff"
-    },
-    {
-     "type": "tag",
-     "at": 16.829,
-     "untilAt": 17.309,
-     "of": "brandP",
-     "text": "PROF. BRAND",
-     "bg": "#e0e0e8"
-    },
-    {
-     "type": "callout",
-     "at": 17.459,
-     "dur": 1.5,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "A WORMHOLE",
-     "sub": "NEAR SATURN",
-     "size": 80,
-     "edge": "#c8a0ff"
-    },
-    {
-     "type": "callout",
-     "at": 20.049,
-     "dur": 1.0,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "\"STAY\"",
-     "size": 96,
-     "edge": "#a8e07a"
-    },
-    {
-     "type": "callout",
-     "at": 21.448999999999998,
-     "dur": 1.0,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "HIS WATCH",
-     "size": 80,
-     "edge": "#ffc23a"
-    },
-    {
-     "type": "speedlines",
-     "at": 22.369,
-     "dur": 0.9,
-     "x": 0.5,
-     "y": 0.5
-    },
-    {
-     "type": "callout",
-     "at": 23.108,
-     "dur": 1.2,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "MILLER'S PLANET",
-     "size": 74,
-     "edge": "#7ae8f0"
-    },
-    {
-     "type": "callout",
-     "at": 24.259,
-     "dur": 2.3,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "1 HOUR HERE",
-     "sub": "= 7 YEARS ON EARTH",
-     "size": 80,
-     "edge": "#ffc23a"
-    },
-    {
-     "type": "tag",
-     "at": 26.109,
-     "untilAt": 27.108,
-     "of": "doyle",
-     "text": "DOYLE",
-     "bg": "#ffd8a8"
-    },
-    {
-     "type": "callout",
-     "at": 27.108,
-     "dur": 1.2,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "A GIANT WAVE",
-     "size": 80,
-     "edge": "#7ae8f0"
-    },
-    {
-     "type": "tag",
-     "at": 27.358,
-     "untilAt": 27.857999999999997,
-     "of": "amelia",
-     "text": "BRAND",
-     "bg": "#c8d8ff"
-    },
-    {
-     "type": "impactframe",
-     "at": 28.337999999999997,
-     "dur": 0.06
-    },
-    {
-     "type": "callout",
-     "at": 29.048,
-     "dur": 1.5,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "23 YEARS",
-     "sub": "GONE",
-     "size": 96,
-     "edge": "#ff8a7a"
-    },
-    {
-     "type": "tag",
-     "at": 31.598,
-     "untilAt": 32.288000000000004,
-     "of": "mann",
-     "text": "DR. MANN",
-     "bg": "#ffe08a"
-    },
-    {
-     "type": "callout",
-     "at": 32.388000000000005,
-     "dur": 1.5,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "FAKED DATA",
-     "sub": "TO GET RESCUED",
-     "size": 80,
-     "edge": "#ff6a5a"
-    },
-    {
-     "type": "impactframe",
-     "at": 34.278,
-     "dur": 0.06
-    },
-    {
-     "type": "callout",
-     "at": 35.898,
-     "dur": 1.0,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "LOW ON FUEL",
-     "size": 80,
-     "edge": "#ff8a5a"
-    },
-    {
-     "type": "callout",
-     "at": 38.488,
-     "dur": 1.9,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "GARGANTUA",
-     "sub": "A BLACK HOLE",
-     "size": 84,
-     "edge": "#ffc23a"
-    },
-    {
-     "type": "speedlines",
-     "at": 40.738,
-     "dur": 0.6,
-     "x": 0.5,
-     "y": 0.5
-    },
-    {
-     "type": "callout",
-     "at": 42.538,
-     "dur": 1.6,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "EVERY MOMENT",
-     "sub": "OF MURPH'S ROOM",
-     "size": 76,
-     "edge": "#ffcc5a"
-    },
-    {
-     "type": "callout",
-     "at": 45.245,
-     "dur": 0.95,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "HE WAS THE GHOST",
-     "size": 72,
-     "edge": "#c8a0ff"
-    },
-    {
-     "type": "callout",
-     "at": 48.074999999999996,
-     "dur": 0.9,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "MORSE CODE",
-     "sub": ". - - .",
-     "size": 80,
-     "edge": "#ffc23a"
-    },
-    {
-     "type": "tag",
-     "at": 48.89,
-     "untilAt": 49.695,
-     "of": "murphA",
-     "text": "MURPH",
-     "bg": "#ffb89a"
-    },
-    {
-     "type": "callout",
-     "at": 49.745000000000005,
-     "dur": 1.1,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "GRAVITY: SOLVED",
-     "size": 74,
-     "edge": "#7aff9a"
-    },
-    {
-     "type": "callout",
-     "at": 53.135,
-     "dur": 1.3,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "A STATION",
-     "sub": "BY SATURN",
-     "size": 80,
-     "edge": "#8ac8ff"
-    },
-    {
-     "type": "tag",
-     "at": 54.975,
-     "untilAt": 55.835,
-     "of": "murphOH",
-     "text": "MURPH",
-     "bg": "#ffb89a"
-    },
-    {
-     "type": "callout",
-     "at": 56.495,
-     "dur": 0.9,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "FIND BRAND",
-     "size": 82,
-     "edge": "#c8d8ff"
-    },
-    {
-     "type": "callout",
-     "at": 57.425000000000004,
-     "dur": 2.1240000000000023,
-     "x": 0.5,
-     "y": 0.17,
-     "text": "WOULD YOU",
-     "sub": "HAVE STAYED?",
-     "size": 86,
-     "edge": "#a8e07a"
-    },
-    {
-     "type": "darken",
+     "id": "cooper",
+     "cast": "cooper",
+     "x": 0.25,
+     "y": 0.99,
+     "scale": 1.35,
+     "z": "fg",
+     "mood": "neutral",
+     "lookAt": "down",
      "keys": [
       {
-       "at": 59.149,
-       "a": 0.0
-      },
-      {
-       "at": 59.54900000000001,
-       "a": 1.0
+       "cue": "code",
+       "mood": "shocked"
       }
      ]
     },
     {
-     "type": "flash",
-     "at": 18.945,
-     "dur": 0.32,
-     "amount": 0.95
+     "id": "murph",
+     "cast": "murphK",
+     "x": 0.8,
+     "y": 0.97,
+     "scale": 0.95,
+     "z": "fg",
+     "flip": true,
+     "mood": "worried",
+     "lookAt": "down"
+    }
+   ],
+   "fx": [
+    {
+     "type": "dustfall",
+     "at": 0.0,
+     "n": 300,
+     "x0": 0.32,
+     "x1": 0.72,
+     "yTop": 0.12,
+     "yFloor": 0.9,
+     "stripes": [
+      0.05,
+      0.16,
+      0.24,
+      0.45,
+      0.55,
+      0.78,
+      0.9
+     ],
+     "spread": 1.4,
+     "ppm": 500,
+     "vt": 0.7,
+     "z": "mid"
     },
     {
-     "type": "flash",
-     "at": 22.769,
-     "dur": 0.32,
-     "amount": 0.95
+     "type": "card",
+     "at": "code",
+     "text": "a code in the dust",
+     "y": 0.13,
+     "x": 0.5,
+     "size": 84,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "She"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.0,
+     "gain": 0.3
     },
     {
-     "type": "flash",
-     "at": 22.928,
-     "dur": 0.32,
-     "amount": 0.95
+     "type": "ting",
+     "at": "code",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "cue": "She",
+   "loc": "i_bedroom",
+   "camera": {
+    "move": "push",
+    "amount": 1.2,
+    "focus": [
+     0.45,
+     0.4
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "murph",
+     "cast": "murphK",
+     "x": 0.62,
+     "y": 0.907,
+     "scale": 2.0,
+     "z": "fg",
+     "flip": true,
+     "action": "point",
+     "mood": "worried",
+     "lookAt": "left",
+     "keys": [
+      {
+       "cue": "ghost",
+       "mood": "scared",
+       "lookAt": "camera"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "fallbook",
+     "at": "calls",
+     "x": 0.2,
+     "y": 0.36,
+     "yFloor": 0.9,
+     "dir": 1,
+     "col": "#3a6ab0",
+     "z": "mid"
     },
     {
-     "type": "flash",
-     "at": 30.637999999999998,
-     "dur": 0.32,
-     "amount": 0.95
+     "type": "card",
+     "at": "ghost",
+     "text": "\"a ghost\"",
+     "y": 0.13,
+     "x": 0.5,
+     "size": 92,
+     "rot": -0.035,
+     "z": "screen",
+     "dur": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "type": "knock",
+     "at": "calls",
+     "gain": 0.6
     },
     {
-     "type": "flash",
-     "at": 35.620000000000005,
-     "dur": 0.32,
-     "amount": 0.95
+     "type": "sting",
+     "at": "ghost",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "cue": "It leads",
+   "loc": "i_hangar",
+   "camera": {
+    "move": "tilt_up",
+    "amount": 1.0,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "transition": "whip",
+   "characters": [
+    {
+     "id": "cooper",
+     "cast": "cooper",
+     "x": 0.3,
+     "y": 0.96,
+     "scale": 1.0,
+     "z": "fg",
+     "mood": "neutral",
+     "lookAt": "up",
+     "enter": "slide",
+     "keys": [
+      {
+       "cue": "base",
+       "mood": "shocked"
+      }
+     ]
     },
     {
-     "type": "flash",
-     "at": 41.128,
-     "dur": 0.32,
-     "amount": 0.95
+     "id": "murph",
+     "cast": "murphK",
+     "x": 0.45,
+     "y": 0.97,
+     "scale": 0.72,
+     "z": "fg",
+     "mood": "shocked",
+     "lookAt": "up",
+     "enter": "slide"
+    }
+   ],
+   "fx": [
+    {
+     "type": "card",
+     "at": "secret",
+     "text": "secret NASA base",
+     "y": 0.12,
+     "x": 0.5,
+     "size": 86,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "and a"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.0
     },
     {
-     "type": "flash",
-     "at": 46.184999999999995,
-     "dur": 0.32,
-     "amount": 0.95
+     "type": "sting",
+     "at": "base",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "cue": "and a",
+   "loc": "i_hangar",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.62,
+     0.55
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "prof",
+     "cast": "prof",
+     "x": 0.28,
+     "y": 0.923,
+     "scale": 1.9,
+     "z": "fg",
+     "action": "present",
+     "mood": "determined",
+     "lookAt": "right"
     },
     {
-     "type": "flash",
-     "at": 52.160000000000004,
-     "dur": 0.32,
-     "amount": 0.95
+     "id": "cooper",
+     "cast": "cooper",
+     "x": 0.86,
+     "y": 0.914,
+     "scale": 1.7,
+     "z": "fg",
+     "flip": true,
+     "mood": "shocked",
+     "lookAt": "left"
+    }
+   ],
+   "fx": [
+    {
+     "type": "card",
+     "at": "wormhole",
+     "text": "a wormhole",
+     "y": 0.12,
+     "x": 0.5,
+     "size": 92,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "Murph",
+     "sub": "near Saturn"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "ting",
+     "at": "wormhole",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "cue": "Murph begs",
+   "loc": "i_bedroom",
+   "camera": {
+    "move": "push",
+    "amount": 1.2,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "murph",
+     "cast": "murphK",
+     "x": 0.6,
+     "y": 0.952,
+     "scale": 2.1,
+     "z": "fg",
+     "flip": true,
+     "action": "flail",
+     "mood": "angry",
+     "lookAt": "left",
+     "keys": [
+      {
+       "cue": "stay",
+       "action": "idle",
+       "mood": "sad",
+       "lookAt": "camera"
+      }
+     ]
     },
     {
+     "id": "cooper",
+     "cast": "cooper",
+     "x": 0.02,
+     "y": 0.961,
+     "scale": 2.3,
+     "z": "near",
+     "mood": "sad",
+     "lookAt": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "gulp",
+     "at": "stay",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "cue": "Cooper leaves",
+   "loc": "i_bedroom",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "murph",
+     "cast": "murphK",
+     "x": 0.72,
+     "y": 0.98,
+     "scale": 1.3,
+     "z": "fg",
+     "flip": true,
+     "mood": "sad",
+     "lookAt": "cooper",
+     "keys": [
+      {
+       "cue": "watch",
+       "action": "hold",
+       "prop": "watch",
+       "lookAt": "down"
+      }
+     ]
+    },
+    {
+     "id": "cooper",
+     "cast": "cooper",
+     "x": 0.32,
+     "y": 0.99,
+     "scale": 1.5,
+     "z": "fg",
+     "action": "present",
+     "prop": "watch",
+     "mood": "sad",
+     "lookAt": "murph",
+     "keys": [
+      {
+       "cue": "watch",
+       "action": "idle",
+       "prop": null
+      },
+      {
+       "cue": "goes",
+       "flip": true,
+       "lookAt": "left"
+      }
+     ],
+     "move": {
+      "x": -0.35,
+      "to": 1.1,
+      "from": "goes"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "type": "ting",
+     "at": "watch",
+     "gain": 0.5
+    },
+    {
+     "type": "whoosh",
+     "at": "goes",
+     "gain": 0.4
+    }
+   ]
+  },
+  {
+   "cue": "Miller's",
+   "loc": "i_miller",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   "transition": "whip",
+   "characters": [
+    {
+     "id": "brand",
+     "cast": "brand",
+     "x": 0.2,
+     "y": 1.0,
+     "scale": 1.05,
+     "z": "fg",
+     "mood": "neutral",
+     "lookAt": "right"
+    },
+    {
+     "id": "doyle",
+     "cast": "doyle",
+     "x": 0.82,
+     "y": 1.0,
+     "scale": 1.0,
+     "z": "fg",
+     "flip": true,
+     "mood": "neutral",
+     "lookAt": "left"
+    },
+    {
+     "id": "cooper",
+     "cast": "cooperS",
+     "x": 0.5,
+     "y": 0.89,
+     "scale": 1.6,
+     "z": "fg",
+     "mood": "determined",
+     "lookAt": "camera",
+     "keys": [
+      {
+       "cue": "seven",
+       "mood": "shocked"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "card",
+     "at": "Miller's",
+     "text": "Miller's planet",
+     "y": 0.12,
+     "x": 0.5,
+     "size": 90,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "one"
+    },
+    {
+     "type": "card",
+     "at": "one",
+     "text": "1 hour here",
+     "y": 0.11,
+     "x": 0.5,
+     "size": 92,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "A giant",
+     "sub": "= 7 years on Earth"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.0
+    },
+    {
+     "type": "ting",
+     "at": "seven",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "cue": "A giant",
+   "loc": "i_miller",
+   "camera": {
+    "move": "punch",
+    "amount": 0.7,
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "cooper",
+     "cast": "cooperS",
+     "x": 0.62,
+     "y": 0.99,
+     "scale": 1.2,
+     "z": "fg",
+     "flip": true,
+     "action": "run",
+     "mood": "scared",
+     "move": {
+      "x": 0.08,
+      "to": "Doyle",
+      "from": 0.15
+     }
+    },
+    {
+     "id": "doyle",
+     "cast": "doyle",
+     "x": 0.82,
+     "y": 0.99,
+     "scale": 1.1,
+     "z": "fg",
+     "flip": true,
+     "mood": "shocked",
+     "lookAt": "up",
+     "keys": [
+      {
+       "cue": "kills",
+       "ragdoll": true,
+       "mood": "scared"
+      }
+     ],
+     "move": {
+      "x": 1.4,
+      "y": 0.6,
+      "to": 0.95,
+      "from": "kills"
+     }
+    }
+   ],
+   "fx": [
+    {
      "type": "flash",
-     "at": 53.992000000000004,
-     "dur": 0.32,
-     "amount": 0.95
+     "at": "kills",
+     "dur": 0.25,
+     "amount": 0.5
+    },
+    {
+     "type": "impactframe",
+     "at": "kills"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "boom",
+     "at": "wave"
+    },
+    {
+     "type": "whoosh",
+     "at": "kills"
+    }
+   ]
+  },
+  {
+   "cue": "and twenty-three",
+   "loc": "i_cabin",
+   "camera": {
+    "move": "push",
+    "amount": 1.2,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "cooper",
+     "cast": "cooperX",
+     "x": 0.5,
+     "y": 0.976,
+     "scale": 2.2,
+     "z": "fg",
+     "mood": "shocked",
+     "lookAt": "camera",
+     "keys": [
+      {
+       "cue": "gone",
+       "mood": "sad",
+       "lookAt": "down"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "cardcount",
+     "at": "twenty-three",
+     "keys": [
+      {
+       "at": "twenty-three",
+       "n": 0
+      },
+      {
+       "at": "gone",
+       "n": 23
+      }
+     ],
+     "suffix": " years",
+     "y": 0.13,
+     "size": 110,
+     "untilAt": "Then",
+     "sub": "gone",
+     "z": "screen"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "gulp",
+     "at": "gone",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "cue": "Then",
+   "loc": "i_ice",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.62,
+     0.45
+    ]
+   },
+   "transition": "whip",
+   "characters": [
+    {
+     "id": "cooper",
+     "cast": "cooperS",
+     "x": 0.2,
+     "y": 0.98,
+     "scale": 1.1,
+     "z": "fg",
+     "mood": "neutral",
+     "lookAt": "mann"
+    },
+    {
+     "id": "mann",
+     "cast": "mann",
+     "x": 0.66,
+     "y": 0.923,
+     "scale": 1.9,
+     "z": "fg",
+     "flip": true,
+     "action": "wave",
+     "mood": "happy",
+     "lookAt": "camera"
+    }
+   ],
+   "fx": [
+    {
+     "type": "card",
+     "at": "Mann",
+     "text": "Dr. Mann",
+     "y": 0.12,
+     "x": 0.5,
+     "size": 96,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "He"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "pop",
+     "at": "Mann",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "cue": "He faked",
+   "loc": "i_ice",
+   "camera": {
+    "move": "push",
+    "amount": 1.2,
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "mann",
+     "cast": "mann",
+     "x": 0.5,
+     "y": 0.981,
+     "scale": 2.3,
+     "z": "fg",
+     "action": "hold",
+     "prop": "papers",
+     "mood": "smug",
+     "lookAt": "camera",
+     "keys": [
+      {
+       "cue": "rescued",
+       "lookAt": "left"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "card",
+     "at": "faked",
+     "text": "faked data",
+     "y": 0.12,
+     "x": 0.5,
+     "size": 96,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "and tries"
     }
    ],
    "sfx": [
     {
      "type": "sting",
-     "at": 0.25,
-     "gain": 0.35
-    },
-    {
-     "type": "wind",
-     "at": 4.813,
-     "dur": 3.2,
+     "at": "faked",
      "gain": 0.5
-    },
-    {
-     "type": "rumble",
-     "at": 6.16,
-     "dur": 2.0,
-     "gain": 0.5
-    },
-    {
-     "type": "whoosh",
-     "at": 7.779999999999999,
-     "dur": 0.7,
-     "gain": 0.6
-    },
-    {
-     "type": "whoosh",
-     "at": 10.48,
-     "dur": 0.8,
-     "gain": 0.7
-    },
-    {
-     "type": "gust",
-     "at": 10.96,
-     "dur": 1.6,
-     "gain": 0.35
-    },
-    {
-     "type": "ting",
-     "at": 11.16,
-     "gain": 0.3
-    },
-    {
-     "type": "knock",
-     "at": 14.719,
-     "gain": 0.6
-    },
-    {
-     "type": "whoosh",
-     "at": 15.329,
-     "dur": 1.1,
-     "gain": 0.8
-    },
-    {
-     "type": "hum",
-     "at": 16.529,
-     "dur": 2.4,
-     "gain": 0.3
-    },
-    {
-     "type": "charge",
-     "at": 17.209,
-     "dur": 0.9,
-     "gain": 0.3
-    },
-    {
-     "type": "whoosh",
-     "at": 18.985,
-     "dur": 0.5,
-     "gain": 0.7
-    },
-    {
-     "type": "ting",
-     "at": 21.549,
-     "gain": 0.35
-    },
-    {
-     "type": "whoosh",
-     "at": 22.468999999999998,
-     "dur": 0.7,
-     "gain": 0.9
-    },
-    {
-     "type": "boom",
-     "at": 22.968,
-     "gain": 0.5
-    },
-    {
-     "type": "whoosh",
-     "at": 22.768,
-     "dur": 0.5,
-     "gain": 0.9
-    },
-    {
-     "type": "tick",
-     "at": 24.409,
-     "gain": 0.6
-    },
-    {
-     "type": "tick",
-     "at": 24.909,
-     "gain": 0.6
-    },
-    {
-     "type": "tick",
-     "at": 25.229,
-     "gain": 0.6
-    },
-    {
-     "type": "tick",
-     "at": 25.729,
-     "gain": 0.6
-    },
-    {
-     "type": "rumble",
-     "at": 26.309,
-     "dur": 2.6,
-     "gain": 0.6
-    },
-    {
-     "type": "crash",
-     "at": 28.337999999999997,
-     "gain": 0.6
-    },
-    {
-     "type": "rumble",
-     "at": 28.337999999999997,
-     "dur": 1.4,
-     "gain": 0.8
-    },
-    {
-     "type": "engine",
-     "at": 29.448,
-     "dur": 1.3,
-     "gain": 0.45
-    },
-    {
-     "type": "whoosh",
-     "at": 30.528,
-     "dur": 0.5,
-     "gain": 0.8
-    },
-    {
-     "type": "wind",
-     "at": 30.708,
-     "dur": 3.4,
-     "gain": 0.35
-    },
-    {
-     "type": "beep",
-     "at": 32.958,
-     "gain": 0.3
-    },
-    {
-     "type": "punch",
-     "at": 34.278,
-     "gain": 0.6
-    },
-    {
-     "type": "slam",
-     "at": 35.028,
-     "gain": 0.5
-    },
-    {
-     "type": "whoosh",
-     "at": 35.510000000000005,
-     "dur": 0.5,
-     "gain": 0.8
-    },
-    {
-     "type": "hum",
-     "at": 35.690000000000005,
-     "dur": 5.4,
-     "gain": 0.35
-    },
-    {
-     "type": "beep",
-     "at": 36.198,
-     "gain": 0.25
-    },
-    {
-     "type": "crackle",
-     "at": 36.968,
-     "dur": 0.3,
-     "gain": 0.4
-    },
-    {
-     "type": "whoosh",
-     "at": 37.758,
-     "dur": 1.2,
-     "gain": 0.6
-    },
-    {
-     "type": "rumble",
-     "at": 38.778,
-     "dur": 2.2,
-     "gain": 0.5
-    },
-    {
-     "type": "whoosh",
-     "at": 40.838,
-     "dur": 0.6,
-     "gain": 0.9
-    },
-    {
-     "type": "boom",
-     "at": 41.168,
-     "gain": 0.45
-    },
-    {
-     "type": "hum",
-     "at": 41.198,
-     "dur": 4.8,
-     "gain": 0.3
-    },
-    {
-     "type": "knock",
-     "at": 45.544999999999995,
-     "gain": 0.5
-    },
-    {
-     "type": "ting",
-     "at": 45.495,
-     "gain": 0.3
-    },
-    {
-     "type": "tick",
-     "at": 46.404999999999994,
-     "gain": 0.9
-    },
-    {
-     "type": "tick",
-     "at": 46.824999999999996,
-     "gain": 0.7
-    },
-    {
-     "type": "tick",
-     "at": 47.245,
-     "gain": 0.7
-    },
-    {
-     "type": "tick",
-     "at": 47.66499999999999,
-     "gain": 0.9
-    },
-    {
-     "type": "tick",
-     "at": 48.084999999999994,
-     "gain": 0.7
-    },
-    {
-     "type": "tick",
-     "at": 48.504999999999995,
-     "gain": 0.7
-    },
-    {
-     "type": "sting",
-     "at": 49.795,
-     "gain": 0.45
-    },
-    {
-     "type": "rumble",
-     "at": 48.99000000000001,
-     "dur": 3.2,
-     "gain": 0.6
-    },
-    {
-     "type": "engine",
-     "at": 50.575,
-     "dur": 1.6,
-     "gain": 0.5
-    },
-    {
-     "type": "whoosh",
-     "at": 52.050000000000004,
-     "dur": 0.5,
-     "gain": 0.8
-    },
-    {
-     "type": "hum",
-     "at": 52.230000000000004,
-     "dur": 1.8,
-     "gain": 0.3
-    },
-    {
-     "type": "whoosh",
-     "at": 53.932,
-     "dur": 0.4,
-     "gain": 0.6
-    },
-    {
-     "type": "beep",
-     "at": 55.375,
-     "gain": 0.18
-    },
-    {
-     "type": "beep",
-     "at": 56.375,
-     "gain": 0.18
-    },
-    {
-     "type": "beep",
-     "at": 57.375,
-     "gain": 0.18
-    },
-    {
-     "type": "sting",
-     "at": 57.475,
-     "gain": 0.4
-    }
-   ],
-   "charTint": [
-    {
-     "at": 0.0,
-     "col": "#ffe0c0",
-     "a": 0.05
     }
    ]
+  },
+  {
+   "cue": "and tries",
+   "loc": "i_ice",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "mann",
+     "cast": "mann",
+     "x": 0.3,
+     "y": 0.98,
+     "scale": 1.4,
+     "z": "fg",
+     "mood": "angry",
+     "lookAt": "cooper",
+     "keys": [
+      {
+       "cue": "kill",
+       "action": "punch"
+      }
+     ]
+    },
+    {
+     "id": "cooper",
+     "cast": "cooperS",
+     "x": 0.62,
+     "y": 0.98,
+     "scale": 1.4,
+     "z": "fg",
+     "flip": true,
+     "mood": "neutral",
+     "lookAt": "mann",
+     "keys": [
+      {
+       "cue": "kill",
+       "mood": "shocked",
+       "ragdoll": true
+      }
+     ],
+     "move": {
+      "x": 1.25,
+      "y": 0.9,
+      "to": 0.9,
+      "from": "kill"
+     }
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "at": "kill",
+     "dur": 0.2,
+     "amount": 0.5
+    },
+    {
+     "type": "impactframe",
+     "at": "kill"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "boom",
+     "at": "kill",
+     "gain": 0.8
+    }
+   ]
+  },
+  {
+   "cue": "Low",
+   "loc": "i_cabin",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "whip",
+   "characters": [
+    {
+     "id": "brand",
+     "cast": "brandX",
+     "x": 0.3,
+     "y": 0.89,
+     "scale": 1.6,
+     "z": "fg",
+     "mood": "worried",
+     "lookAt": "right"
+    },
+    {
+     "id": "cooper",
+     "cast": "cooperX",
+     "x": 0.72,
+     "y": 0.914,
+     "scale": 1.7,
+     "z": "fg",
+     "flip": true,
+     "mood": "worried",
+     "lookAt": "camera"
+    }
+   ],
+   "fx": [
+    {
+     "type": "fuel",
+     "at": "Low",
+     "from": 0.35,
+     "to": 0.05,
+     "dur": 0.9,
+     "y": 0.15,
+     "untilAt": "Cooper",
+     "z": "screen"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "gulp",
+     "at": "fuel",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "cue": "Cooper detaches",
+   "loc": "i_garg",
+   "camera": {
+    "move": "push",
+    "amount": 1.3,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "transition": "cut",
+   "fx": [
+    {
+     "type": "spinfall",
+     "at": "detaches",
+     "cast": "cooperS",
+     "x": 0.62,
+     "y": 0.72,
+     "tx": 0.5,
+     "ty": 0.36,
+     "scale": 0.6,
+     "dur": 2.9,
+     "z": "mid"
+    },
+    {
+     "type": "card",
+     "at": "Gargantua",
+     "text": "Gargantua",
+     "y": 0.12,
+     "x": 0.5,
+     "size": 100,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "so",
+     "sub": "a black hole"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": "detaches"
+    },
+    {
+     "type": "sting",
+     "at": "Gargantua",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "cue": "so",
+   "loc": "i_cabin",
+   "camera": {
+    "move": "push",
+    "amount": 1.2,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "brand",
+     "cast": "brandX",
+     "x": 0.5,
+     "y": 0.976,
+     "scale": 2.2,
+     "z": "fg",
+     "mood": "sad",
+     "lookAt": "camera",
+     "keys": [
+      {
+       "cue": "make",
+       "mood": "determined"
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "cue": "Inside",
+   "loc": "i_tess",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "transition": "whip",
+   "characters": [
+    {
+     "id": "cooper",
+     "cast": "cooperS",
+     "x": 0.5,
+     "y": 0.82,
+     "scale": 1.5,
+     "z": "fg",
+     "action": "float",
+     "mood": "shocked",
+     "lookAt": "left",
+     "air": [
+      {
+       "at": 0,
+       "h": 0.04
+      },
+      {
+       "at": "time",
+       "h": 0.08
+      }
+     ],
+     "keys": [
+      {
+       "cue": "bedroom",
+       "lookAt": "right"
+      },
+      {
+       "cue": "time",
+       "lookAt": "camera"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "card",
+     "at": "across",
+     "text": "every moment",
+     "y": 0.12,
+     "x": 0.5,
+     "size": 90,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "He",
+     "sub": "of Murph's room"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "cue": "He was",
+   "loc": "i_tess",
+   "camera": {
+    "move": "punch",
+    "amount": 0.6,
+    "focus": [
+     0.45,
+     0.45
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "cooper",
+     "cast": "cooperS",
+     "x": 0.62,
+     "y": 0.927,
+     "scale": 2.0,
+     "z": "fg",
+     "flip": true,
+     "action": "knock",
+     "mood": "shocked",
+     "lookAt": "left",
+     "keys": [
+      {
+       "cue": "ghost",
+       "mood": "sad",
+       "lookAt": "camera"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "fallbook",
+     "at": "was",
+     "x": 0.2,
+     "y": 0.42,
+     "yFloor": 0.95,
+     "dir": -1,
+     "col": "#a83a2a",
+     "z": "mid"
+    },
+    {
+     "type": "card",
+     "at": "ghost",
+     "text": "he was the ghost",
+     "y": 0.12,
+     "x": 0.5,
+     "size": 88,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "He ticks"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "knock",
+     "at": "was",
+     "gain": 0.6
+    },
+    {
+     "type": "sting",
+     "at": "ghost",
+     "gain": 0.6
+    }
+   ]
+  },
+  {
+   "cue": "He ticks",
+   "loc": "i_tess",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "cooper",
+     "cast": "cooperS",
+     "x": 0.5,
+     "y": 0.976,
+     "scale": 2.2,
+     "z": "fg",
+     "action": "knock",
+     "mood": "determined",
+     "lookAt": "right"
+    }
+   ],
+   "fx": [
+    {
+     "type": "card",
+     "at": "Morse",
+     "text": "Morse code",
+     "y": 0.12,
+     "x": 0.5,
+     "size": 96,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "Murph",
+     "sub": "in the second hand"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "tick",
+     "at": "ticks",
+     "gain": 0.5
+    },
+    {
+     "type": "tick",
+     "at": "data",
+     "gain": 0.5
+    },
+    {
+     "type": "tick",
+     "at": "watch",
+     "gain": 0.5
+    },
+    {
+     "type": "tick",
+     "at": "Morse",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "cue": "Murph cracks",
+   "loc": "i_bedroom",
+   "camera": {
+    "move": "push",
+    "amount": 1.2,
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "transition": "whip",
+   "characters": [
+    {
+     "id": "murph",
+     "cast": "murphA",
+     "x": 0.5,
+     "y": 0.976,
+     "scale": 2.2,
+     "z": "fg",
+     "action": "hold",
+     "prop": "watch",
+     "mood": "shocked",
+     "lookAt": "down",
+     "keys": [
+      {
+       "cue": "gravity",
+       "action": "cheer",
+       "prop": null,
+       "mood": "happy",
+       "lookAt": "camera"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "card",
+     "at": "gravity",
+     "text": "gravity: solved",
+     "y": 0.12,
+     "x": 0.5,
+     "size": 92,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "and humanity"
+    },
+    {
+     "type": "confetti",
+     "at": "gravity"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "tada",
+     "at": "gravity",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "cue": "and humanity",
+   "loc": "i_corn",
+   "camera": {
+    "move": "tilt_up",
+    "amount": 1.0,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "murph",
+     "cast": "murphA",
+     "x": 0.18,
+     "y": 0.97,
+     "scale": 1.6,
+     "z": "fg",
+     "mood": "happy",
+     "lookAt": "up"
+    }
+   ],
+   "fx": [
+    {
+     "type": "ark",
+     "at": "leaves",
+     "x": 0.58,
+     "y": 0.6,
+     "scale": 0.55,
+     "thrust": 1.5,
+     "ppm": 9,
+     "z": "mid"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "boom",
+     "at": "leaves",
+     "gain": 0.6
+    },
+    {
+     "type": "whoosh",
+     "at": "Earth"
+    }
+   ]
+  },
+  {
+   "cue": "Cooper wakes",
+   "loc": "i_station",
+   "camera": {
+    "move": "tilt_up",
+    "amount": 1.0,
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "transition": "whip",
+   "characters": [
+    {
+     "id": "cooper",
+     "cast": "cooperG",
+     "x": 0.5,
+     "y": 0.959,
+     "scale": 1.8,
+     "z": "fg",
+     "mood": "shocked",
+     "lookAt": "up",
+     "keys": [
+      {
+       "cue": "Saturn",
+       "mood": "happy",
+       "lookAt": "camera"
+      }
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "card",
+     "at": "station",
+     "text": "a station",
+     "y": 0.12,
+     "x": 0.5,
+     "size": 96,
+     "rot": -0.035,
+     "z": "screen",
+     "untilAt": "Murph",
+     "sub": "by Saturn"
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.0
+    },
+    {
+     "type": "ting",
+     "at": "station",
+     "gain": 0.5
+    }
+   ]
+  },
+  {
+   "cue": "Murph is",
+   "loc": "i_hospital",
+   "camera": {
+    "move": "push",
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   "transition": "cut",
+   "characters": [
+    {
+     "id": "murph",
+     "cast": "murphO",
+     "x": 0.36,
+     "y": 0.8,
+     "scale": 1.25,
+     "z": "fg",
+     "action": "sit",
+     "mood": "happy",
+     "lookAt": "cooper",
+     "keys": [
+      {
+       "cue": "sends",
+       "action": "point",
+       "lookAt": "right"
+      }
+     ]
+    },
+    {
+     "id": "cooper",
+     "cast": "cooperG",
+     "x": 0.76,
+     "y": 0.914,
+     "scale": 1.7,
+     "z": "fg",
+     "flip": true,
+     "mood": "sad",
+     "lookAt": "murph",
+     "keys": [
+      {
+       "cue": "find",
+       "mood": "determined",
+       "lookAt": "camera"
+      }
+     ]
+    }
+   ],
+   "sfx": []
+  },
+  {
+   "cue": "Would",
+   "loc": "i_porch",
+   "camera": {
+    "move": "push",
+    "amount": 1.2,
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "transition": "zoom",
+   "characters": [
+    {
+     "id": "cooper",
+     "cast": "cooper",
+     "x": 0.5,
+     "y": 0.981,
+     "scale": 2.3,
+     "z": "fg",
+     "mood": "sad",
+     "lookAt": "camera"
+    }
+   ],
+   "fx": [
+    {
+     "type": "darken",
+     "at": 0,
+     "keys": [
+      {
+       "at": "stayed",
+       "a": 0.0
+      },
+      {
+       "at": 2.2,
+       "a": 0.0
+      },
+      {
+       "at": 2.7,
+       "a": 1.0
+      }
+     ],
+     "z": "screen"
+    }
+   ],
+   "sfx": []
   }
  ]
 }

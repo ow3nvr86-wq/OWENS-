@@ -56,6 +56,13 @@ const RC_COSTUMES = {
   vest_teal: { body: '#2aa79a', detail: 'vest', pants: '#3a3a44' },
   coat_cream: { body: '#f0e4d2', detail: 'coat', pants: '#c9b8a0' },
   pyjama_blue: { body: '#9ab8e0', detail: 'shirt', pants: '#7a98c4', tie: '#9ab8e0' },
+  workshirt_blue: { body: '#5f86b8', detail: 'flannel', pants: '#4a3c2e' },                       // Movies in a Minute: Interstellar (original designs)
+  space_white: { body: '#eceae4', detail: 'space', pants: '#dedbd3', patch: '#d8663a' },
+  space_white_b: { body: '#eceae4', detail: 'space', pants: '#dedbd3', patch: '#3a7ad8' },
+  kid_yellow: { body: '#f0c23a', detail: 'tee', pants: '#4a6aa0' },
+  cardigan_green: { body: '#5a7a52', detail: 'jacket', pants: '#3a3630' },
+  labcoat: { body: '#f2f0ea', detail: 'suit', pants: '#5a5c64', tie: '#2f4a7a' },
+  gown_blue: { body: '#b8d0ea', detail: 'tee', pants: '#b8d0ea' },
 };
 function rcTorso(g, cos, w, h, t) {
   const x = -w / 2, y = -h, r = w * 0.48;
@@ -156,6 +163,13 @@ function rcTorso(g, cos, w, h, t) {
     for (const sx of [-1, 1]) { g.beginPath(); g.moveTo(sx * w * 0.2, y); g.lineTo(sx * w * 0.12, y + h * 0.42); g.lineTo(sx * w * 0.5, y + h * 0.16); g.lineTo(sx * w * 0.42, y); g.closePath(); g.fillStyle = dark; g.fill(); }
     for (const sx of [-1, 1]) { g.fillStyle = 'rgba(255,255,255,0.22)'; g.fillRect(sx < 0 ? x + 10 : x + w - 22, y + 20, 8, h * 0.7); }
     g.fillStyle = dark; g.fillRect(x, y + h - 20, w, 16);
+  } else if (cos.detail === 'space') {                                     // a white spacesuit: collar ring, chest unit, straps, patches
+    g.beginPath(); g.ellipse(0, y + 6, w * 0.5, 22, 0, 0, 7); g.fillStyle = '#b9b7b0'; g.fill(); g.lineWidth = 3; g.strokeStyle = ink; g.stroke();
+    for (const sx of [-1, 1]) { g.beginPath(); g.moveTo(sx * w * 0.36, y + 18); g.lineTo(sx * w * 0.22, y + h * 0.92); g.lineWidth = 9; g.strokeStyle = '#9d9a92'; g.stroke(); }
+    g.beginPath(); g.roundRect(-w * 0.26, y + h * 0.3, w * 0.52, h * 0.24, 8); g.fillStyle = '#8f8c86'; g.fill(); g.lineWidth = 3; g.strokeStyle = ink; g.stroke();
+    ['#e04a3a', '#f0c040', '#3ab070', '#3a8ae0'].forEach((c, k) => { g.beginPath(); g.arc(-w * 0.15 + k * w * 0.1, y + h * 0.42, 5, 0, 7); g.fillStyle = c; g.fill(); });
+    g.beginPath(); g.roundRect(w * 0.18, y + h * 0.12, w * 0.22, h * 0.1, 3); g.fillStyle = cos.patch || '#d8663a'; g.fill(); g.lineWidth = 2; g.strokeStyle = ink; g.stroke();
+    g.fillStyle = '#b9b7b0'; g.fillRect(x, y + h * 0.7, w, 12); g.fillStyle = cos.patch || '#d8663a'; g.fillRect(x, y + h - 16, w, 10);
   } else if (cos.detail === 'coat') {                                      // long dark coat, ragged collar, belt
     g.beginPath(); g.ellipse(0, y + 10, w * 0.5, 26, 0, 0, Math.PI); g.fillStyle = '#4a4048'; g.fill();
     for (let k = 0; k < 10; k++) { g.beginPath(); g.moveTo(-w * 0.48 + k * w * 0.1, y + 14); g.lineTo(-w * 0.44 + k * w * 0.1, y + 34); g.lineWidth = 3; g.strokeStyle = '#5c5058'; g.stroke(); }

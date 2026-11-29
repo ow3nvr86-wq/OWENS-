@@ -222,7 +222,7 @@ function fxDraw(g, fx, s, t) {
   if (fx.type === 'impact') impactBurst(g, fx.x * W, fx.y * H, fx.t0, t, fx.r || 220);
   if (window.FX2 && FX2[fx.type]) FX2[fx.type](g, fx, s, t);
 }
-const SCREEN_FX = new Set(['glow', 'flash', 'tint', 'storm_tint', 'confetti', 'hud', 'logo', 'speedlines', 'impactframe', 'tag', 'stars', 'title', 'bubble', 'sirenglow', 'snow', 'fog', 'pa', 'waves', 'counter', 'silhouette', 'eyes', 'nametag', 'flicker', 'darken', 'gauge', 'callout', 'gravity', 'rain', 'years', 'cash', 'newspaper', 'lightning', 'coderain']);
+const SCREEN_FX = new Set(['card', 'cardcount', 'fuel', 'darken', 'glow', 'flash', 'tint', 'storm_tint', 'confetti', 'hud', 'logo', 'speedlines', 'impactframe', 'tag', 'stars', 'title', 'bubble', 'sirenglow', 'snow', 'fog', 'pa', 'waves', 'counter', 'silhouette', 'eyes', 'nametag', 'flicker', 'darken', 'gauge', 'callout', 'gravity', 'rain', 'years', 'cash', 'newspaper', 'lightning', 'coderain']);
 let CUR_CAM = null;
 function renderShotDepth(g, i, t) {
   const s = SCENES[i], L = LOC[s.loc], cam = cam3At(s, t); CUR_CAM = { s, cam };
@@ -354,7 +354,7 @@ window.renderFrame = renderFrame;
   if (window.loadLogos) await loadLogos(EP, SCRIPT);
   for (const sc of SCRIPT.scenes) if (sc.bgseq && window.loadSeq) await loadSeq(EP, sc.bgseq.dir);
   if (FEAT.lipSync) { try { VISKEYS = (await (await fetch('../' + EP + '/work/visemes.json')).json()).keys; } catch (e) { console.error('no visemes.json: run tools/visemes.py'); } }
-  await document.fonts.load('800 90px Poppins');
+  await document.fonts.load('800 90px Poppins'); try { await document.fonts.load('90px Hand'); } catch (e) {}
   if (window.loadLook) await loadLook(SCRIPT.look || 'ricks_clips');
   window.SCENES = SCENES; window.CHUNKS = CHUNKS; window.ready = true;
 })().catch(e => { console.error('compositor error: ' + e.message); window.loadError = e.message; });
