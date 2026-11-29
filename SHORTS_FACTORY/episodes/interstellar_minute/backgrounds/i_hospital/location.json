@@ -1,0 +1,27 @@
+{
+ "layers": [
+  {
+   "name": "sky",
+   "img": "i_hospital/sky.png",
+   "z": 1000
+  },
+  {
+   "name": "far",
+   "img": "i_hospital/far.png",
+   "z": 400
+  },
+  {
+   "name": "mid",
+   "img": "i_hospital/mid.png",
+   "z": 150
+  },
+  {
+   "name": "fg",
+   "img": "i_hospital/fg.png",
+   "z": 50
+  }
+ ],
+ "sky": "#9fa6a3",
+ "focus": "mid",
+ "focus_m": 4.5
+}

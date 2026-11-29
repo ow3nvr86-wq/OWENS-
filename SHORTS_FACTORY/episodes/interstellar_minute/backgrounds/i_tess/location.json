@@ -1,0 +1,22 @@
+{
+ "layers": [
+  {
+   "name": "sky",
+   "img": "i_tess/sky.png",
+   "z": 1000
+  },
+  {
+   "name": "far",
+   "img": "i_tess/far.png",
+   "z": 400
+  },
+  {
+   "name": "mid",
+   "img": "i_tess/mid.png",
+   "z": 150
+  }
+ ],
+ "sky": "#2c264a",
+ "focus": "mid",
+ "focus_m": 4.5
+}

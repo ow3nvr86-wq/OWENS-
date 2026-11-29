@@ -1,0 +1,17 @@
+{
+ "layers": [
+  {
+   "name": "sky",
+   "img": "i_garg/sky.png",
+   "z": 1000
+  },
+  {
+   "name": "mid",
+   "img": "i_garg/mid.png",
+   "z": 150
+  }
+ ],
+ "sky": "#020109",
+ "focus": "mid",
+ "focus_m": 40.0
+}

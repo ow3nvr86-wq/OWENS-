@@ -1,0 +1,27 @@
+{
+ "layers": [
+  {
+   "name": "sky",
+   "img": "i_ice/sky.png",
+   "z": 1000
+  },
+  {
+   "name": "far",
+   "img": "i_ice/far.png",
+   "z": 400
+  },
+  {
+   "name": "mid",
+   "img": "i_ice/mid.png",
+   "z": 150
+  },
+  {
+   "name": "fg",
+   "img": "i_ice/fg.png",
+   "z": 50
+  }
+ ],
+ "sky": "#9aa2ab",
+ "focus": "mid",
+ "focus_m": 6.0
+}
