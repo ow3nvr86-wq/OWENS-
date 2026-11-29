@@ -1,0 +1,27 @@
+{
+ "layers": [
+  {
+   "name": "sky",
+   "img": "i_porch/sky.png",
+   "z": 1000
+  },
+  {
+   "name": "far",
+   "img": "i_porch/far.png",
+   "z": 400
+  },
+  {
+   "name": "mid",
+   "img": "i_porch/mid.png",
+   "z": 150
+  },
+  {
+   "name": "fg",
+   "img": "i_porch/fg.png",
+   "z": 50
+  }
+ ],
+ "sky": "#b0acaa",
+ "focus": "mid",
+ "focus_m": 5.0
+}
