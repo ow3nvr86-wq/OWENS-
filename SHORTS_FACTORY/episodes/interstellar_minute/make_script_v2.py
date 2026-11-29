@@ -42,9 +42,9 @@ S(cue='failing', loc='i_corn', camera=dict(move='push', focus=[0.5, 0.4]), trans
   sfx=[dict(type='gulp', at='crops', gain=0.5)])
 # 6  Cooper, a farmer and ex-NASA pilot,
 S(cue='Cooper', loc='i_porch', camera=dict(move='push', focus=[0.5, 0.4]), transition='cut',
-  characters=[dict(id='cooper', cast='cooper', x=0.5, y=feet(2.2, 0.44), scale=2.2, z='fg', action='crossed', mood='smug', lookAt='camera', keys=[dict(cue='ex-NASA', action='present', mood='determined', lookAt='right')])],
+  characters=[dict(id='cooper', cast='cooper', x=0.5, y=feet(2.2, 0.44), scale=2.2, z='fg', action='crossed', mood='smug', lookAt='camera', keys=[dict(cue='exNASA', action='present', mood='determined', lookAt='right')])],
   fx=[card('Cooper', 'Cooper', 0.13, size=100, until='finds', sub='farmer + ex-NASA pilot')],
-  sfx=[dict(type='pop', at='Cooper', gain=0.5), dict(type='ting', at='ex-NASA', gain=0.4)])
+  sfx=[dict(type='pop', at='Cooper', gain=0.5), dict(type='ting', at='exNASA', gain=0.4)])
 # 7  finds a code in the dust in his daughter Murph's room.
 S(cue='finds', loc='i_bedroom', camera=dict(move='push', focus=[0.5, 0.75]), transition='whip',
   characters=[dict(id='cooper', cast='cooper', x=0.25, y=0.99, scale=1.35, z='fg', mood='neutral', lookAt='down', keys=[dict(cue='code', mood='shocked')]),
@@ -58,9 +58,9 @@ S(cue='She', loc='i_bedroom', camera=dict(move='push', amount=1.2, focus=[0.45, 
   fx=[dict(type='fallbook', at='calls', x=0.2, y=0.36, yFloor=0.9, dir=1, col='#3a6ab0', z='mid'), card('ghost', '"a ghost"', 0.13, dur=1.0, size=92)],
   sfx=[dict(type='knock', at='calls', gain=0.6), dict(type='sting', at='ghost', gain=0.5)])
 # 9  It leads to a secret NASA base,
-S(cue='It leads', loc='i_hangar', camera=dict(move='tilt_up', amount=1.0, focus=[0.5, 0.45]), transition='whip',
-  characters=[dict(id='cooper', cast='cooper', x=0.3, y=0.96, scale=1.0, z='fg', mood='neutral', lookAt='up', enter='slide', keys=[dict(cue='base', mood='shocked')]),
-              dict(id='murph', cast='murphK', x=0.45, y=0.97, scale=0.72, z='fg', mood='shocked', lookAt='up', enter='slide')],
+S(cue='It leads', loc='i_hangar', camera=dict(move='push', focus=[0.5, 0.55]), transition='whip',
+  characters=[dict(id='cooper', cast='cooper', x=0.3, y=0.95, scale=1.15, z='fg', mood='neutral', lookAt='up', enter='slide', keys=[dict(cue='base', mood='shocked')]),
+              dict(id='murph', cast='murphK', x=0.48, y=0.96, scale=0.85, z='fg', mood='shocked', lookAt='up', enter='slide')],
   fx=[card('secret', 'secret NASA base', 0.12, until='and a', size=86)],
   sfx=[dict(type='whoosh', at=0.0), dict(type='sting', at='base', gain=0.6)])
 # 10 and a wormhole near Saturn.
@@ -91,12 +91,12 @@ S(cue="Miller's", loc='i_miller', camera=dict(move='push', focus=[0.5, 0.55]), t
 S(cue='A giant', loc='i_miller', camera=dict(move='punch', amount=0.7, focus=[0.5, 0.4]), transition='cut',
   characters=[dict(id='cooper', cast='cooperS', x=0.62, y=0.99, scale=1.2, z='fg', flip=True, action='run', mood='scared', move=mv(x=0.08, f=0.15, to='Doyle')),
               dict(id='doyle', cast='doyle', x=0.82, y=0.99, scale=1.1, z='fg', flip=True, mood='shocked', lookAt='up', keys=[dict(cue='kills', ragdoll=True, mood='scared')], move=mv(x=1.4, y=0.6, f='kills', to=0.95))],
-  fx=[dict(type='flash', at='kills', dur=0.25, amount=0.5), dict(type='impactframe', at='kills')],
+  fx=[dict(type='bigwave', at=0.0, yH=0.46, d0=420, A=120, h=30, f=900, z='far'), dict(type='flash', at='kills', dur=0.25, amount=0.5), dict(type='impactframe', at='kills')],
   sfx=[dict(type='boom', at='wave'), dict(type='whoosh', at='kills')])
 # 15 and twenty-three years are gone.
-S(cue='and twenty-three', loc='i_cabin', camera=dict(move='push', amount=1.2, focus=[0.5, 0.42]), transition='cut',
+S(cue='and twentythree', loc='i_cabin', camera=dict(move='push', amount=1.2, focus=[0.5, 0.42]), transition='cut',
   characters=[dict(id='cooper', cast='cooperX', x=0.5, y=feet(2.2, 0.44), scale=2.2, z='fg', mood='shocked', lookAt='camera', keys=[dict(cue='gone', mood='sad', lookAt='down')])],
-  fx=[dict(type='cardcount', at='twenty-three', keys=[dict(at='twenty-three', n=0), dict(at='gone', n=23)], suffix=' years', y=0.13, size=110, untilAt='Then', sub='gone', z='screen')],
+  fx=[dict(type='cardcount', at='twentythree', keys=[dict(at='twentythree', n=0), dict(at='gone', n=23)], suffix=' years', y=0.13, size=110, untilAt='Then', sub='gone', z='screen')],
   sfx=[dict(type='gulp', at='gone', gain=0.6)])
 # 16 Then Dr. Mann.
 S(cue='Then', loc='i_ice', camera=dict(move='push', focus=[0.62, 0.45]), transition='whip',
@@ -152,7 +152,7 @@ S(cue='Murph cracks', loc='i_bedroom', camera=dict(move='push', amount=1.2, focu
   sfx=[dict(type='tada', at='gravity', gain=0.5)])
 # 26 and humanity leaves Earth.
 S(cue='and humanity', loc='i_corn', camera=dict(move='tilt_up', amount=1.0, focus=[0.5, 0.45]), transition='cut',
-  characters=[dict(id='murph', cast='murphA', x=0.18, y=feet(1.6, 0.58), scale=1.6, z='fg', mood='happy', lookAt='up')],
+  characters=[dict(id='murph', cast='murphA', x=0.24, y=feet(1.6, 0.58), scale=1.6, z='fg', mood='happy', lookAt='up')],
   fx=[dict(type='ark', at='leaves', x=0.58, y=0.6, scale=0.55, thrust=1.5, ppm=9, z='mid')],
   sfx=[dict(type='boom', at='leaves', gain=0.6), dict(type='whoosh', at='Earth')])
 # 27 Cooper wakes on a station by Saturn.
@@ -162,7 +162,7 @@ S(cue='Cooper wakes', loc='i_station', camera=dict(move='tilt_up', amount=1.0, f
   sfx=[dict(type='whoosh', at=0.0), dict(type='ting', at='station', gain=0.5)])
 # 28 Murph is old now, and sends him to find Brand.
 S(cue='Murph is', loc='i_hospital', camera=dict(move='push', focus=[0.45, 0.5]), transition='cut',
-  characters=[dict(id='murph', cast='murphO', x=0.36, y=0.8, scale=1.25, z='fg', action='sit', mood='happy', lookAt='cooper', keys=[dict(cue='sends', action='point', lookAt='right')]),
+  characters=[dict(id='murph', cast='murphO', x=0.3, y=0.74, scale=1.15, z='fg', action='sit', mood='happy', lookAt='cooper', keys=[dict(cue='sends', action='point', lookAt='right')]),
               dict(id='cooper', cast='cooperG', x=0.76, y=feet(1.7, 0.5), scale=1.7, z='fg', flip=True, mood='sad', lookAt='murph', keys=[dict(cue='find', mood='determined', lookAt='camera')])],
   sfx=[])
 # 29 Would you have stayed?

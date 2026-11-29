@@ -338,7 +338,7 @@
      "lookAt": "camera",
      "keys": [
       {
-       "cue": "ex-NASA",
+       "cue": "exNASA",
        "action": "present",
        "mood": "determined",
        "lookAt": "right"
@@ -368,7 +368,7 @@
     },
     {
      "type": "ting",
-     "at": "ex-NASA",
+     "at": "exNASA",
      "gain": 0.4
     }
    ]
@@ -534,11 +534,10 @@
    "cue": "It leads",
    "loc": "i_hangar",
    "camera": {
-    "move": "tilt_up",
-    "amount": 1.0,
+    "move": "push",
     "focus": [
      0.5,
-     0.45
+     0.55
     ]
    },
    "transition": "whip",
@@ -547,8 +546,8 @@
      "id": "cooper",
      "cast": "cooper",
      "x": 0.3,
-     "y": 0.96,
-     "scale": 1.0,
+     "y": 0.95,
+     "scale": 1.15,
      "z": "fg",
      "mood": "neutral",
      "lookAt": "up",
@@ -563,9 +562,9 @@
     {
      "id": "murph",
      "cast": "murphK",
-     "x": 0.45,
-     "y": 0.97,
-     "scale": 0.72,
+     "x": 0.48,
+     "y": 0.96,
+     "scale": 0.85,
      "z": "fg",
      "mood": "shocked",
      "lookAt": "up",
@@ -923,6 +922,16 @@
    ],
    "fx": [
     {
+     "type": "bigwave",
+     "at": 0.0,
+     "yH": 0.46,
+     "d0": 420,
+     "A": 120,
+     "h": 30,
+     "f": 900,
+     "z": "far"
+    },
+    {
      "type": "flash",
      "at": "kills",
      "dur": 0.25,
@@ -945,7 +954,7 @@
    ]
   },
   {
-   "cue": "and twenty-three",
+   "cue": "and twentythree",
    "loc": "i_cabin",
    "camera": {
     "move": "push",
@@ -978,10 +987,10 @@
    "fx": [
     {
      "type": "cardcount",
-     "at": "twenty-three",
+     "at": "twentythree",
      "keys": [
       {
-       "at": "twenty-three",
+       "at": "twentythree",
        "n": 0
       },
       {
@@ -1594,7 +1603,7 @@
     {
      "id": "murph",
      "cast": "murphA",
-     "x": 0.18,
+     "x": 0.24,
      "y": 0.97,
      "scale": 1.6,
      "z": "fg",
@@ -1698,9 +1707,9 @@
     {
      "id": "murph",
      "cast": "murphO",
-     "x": 0.36,
-     "y": 0.8,
-     "scale": 1.25,
+     "x": 0.3,
+     "y": 0.74,
+     "scale": 1.15,
      "z": "fg",
      "action": "sit",
      "mood": "happy",

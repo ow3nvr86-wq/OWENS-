@@ -13,5 +13,6 @@
  ],
  "sky": "#020109",
  "focus": "mid",
- "focus_m": 40.0
+ "focus_m": 40.0,
+ "atmosphere": 0.0
 }

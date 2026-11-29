@@ -13,7 +13,6 @@
       g.beginPath(); g.ellipse(0, R * 0.12, R * 1.42, R * 1.36, 0, 0, 7); g.fillStyle = 'rgba(190,220,255,0.16)'; g.fill(); g.lineWidth = 7; g.strokeStyle = ink; g.stroke();
       g.beginPath(); g.ellipse(-R * 0.55, -R * 0.55, R * 0.36, R * 0.16, -0.7, 0, 7); g.fillStyle = 'rgba(255,255,255,0.55)'; g.fill();
       g.beginPath(); g.arc(0, R * 0.12, R * 1.25, 0.35 * Math.PI, 0.55 * Math.PI); g.lineWidth = 5; g.strokeStyle = 'rgba(255,255,255,0.5)'; g.stroke();
-      g.beginPath(); g.ellipse(0, R * 1.32, R * 1.12, R * 0.26, 0, 0, 7); g.fillStyle = '#b9b7b0'; g.fill(); g.lineWidth = 6; g.strokeStyle = ink; g.stroke();
     },
   });
   const baseProp = window.drawHandProp;
@@ -115,6 +114,19 @@
     const K = fx.keys || []; let n = K.length ? K[0].n : 0;
     for (let i = 0; i < K.length; i++) { if (t >= K[i].t) n = K[i].n; else { if (i) { const u = C((t - K[i - 1].t) / (K[i].t - K[i - 1].t)); n = Math.round(K[i - 1].n + (K[i].n - K[i - 1].n) * u * u * (3 - 2 * u)); } break; } }
     FX2.card(g, Object.assign({}, fx, { text: (fx.prefix || '') + n + (fx.suffix || '') }), s, t);
+  };
+
+  // the giant wave: a solitary wave of height A coming in at c = sqrt(g (h + A)); its screen height grows as 1/distance
+  FX2.bigwave = function (g, fx, s, t) {        // {yH (horizon), d0 (m), A (m), h (m), until}
+    const u = t - fx.t0; if (u < 0 || (fx.until && t > fx.until)) return;
+    const A = fx.A || 120, h = fx.h || 30, c = Math.sqrt(9.81 * (h + A)), d = Math.max(25, (fx.d0 || 400) - c * u);
+    const yH = (fx.yH ?? 0.44) * H, f = fx.f || 1500, top = yH - f * A / d, sway = Math.sin(t * 2) * 6;
+    const gr = g.createLinearGradient(0, top, 0, yH + 40); gr.addColorStop(0, '#2f8a96'); gr.addColorStop(0.5, '#1d5f70'); gr.addColorStop(1, '#174a5a');
+    g.beginPath(); g.moveTo(-40, yH + 60); g.lineTo(-40, top + 40);
+    for (let x = -40; x <= W + 40; x += 40) g.lineTo(x, top + 22 * Math.sin(x * 0.012 + t * 1.5) + sway);
+    g.lineTo(W + 40, yH + 60); g.closePath(); g.fillStyle = gr; g.fill(); g.lineWidth = 6; g.strokeStyle = ink; g.stroke();
+    for (let k = 0; k < 9; k++) { g.beginPath(); g.moveTo(-40, top + (k + 1) * (yH - top) / 10); g.quadraticCurveTo(W / 2, top + (k + 1.4) * (yH - top) / 10, W + 40, top + (k + 1) * (yH - top) / 10); g.lineWidth = 3; g.strokeStyle = 'rgba(160,230,235,0.25)'; g.stroke(); }
+    for (let x = -20; x <= W + 40; x += 46) { const y = top + 22 * Math.sin(x * 0.012 + t * 1.5) + sway; g.beginPath(); g.arc(x, y - 6, 26 + 8 * hash(x), Math.PI, 0); g.fillStyle = '#f2f8f8'; g.fill(); g.lineWidth = 4; g.strokeStyle = ink; g.stroke(); }
   };
 
   FX2.fuel = function (g, fx, s, t) {          // {x, y, from, to, dur}
