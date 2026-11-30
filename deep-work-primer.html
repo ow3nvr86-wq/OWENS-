@@ -303,6 +303,14 @@ kbd {
 .wp.false { background: var(--bad); border-color: var(--bad); color: var(--surface); }
 .wp.missed { border: 2.5px dashed var(--accent); background: var(--accent-soft); color: var(--ink); }
 
+/* Blind walk */
+.walkgrid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; width: min(100%, 340px); }
+.walkgrid .cell { font-size: 20px; }
+.walkgrid .cell.start { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.walkgrid.showing .cell { cursor: default; }
+.walkgrid.showing .cell:hover { border-color: var(--line); }
+.walk-move { font: 800 clamp(48px, 12vw, 80px)/1 var(--f-display); min-height: 1.1em; }
+
 /* Inner clock */
 .clock-face { font: 700 clamp(56px, 13vw, 96px)/1 var(--f-mono); font-variant-numeric: tabular-nums; min-height: 1.1em; }
 .clock-face.hidden-time { color: var(--muted); }
@@ -629,6 +637,12 @@ kbd {
       glyph: '?.?? s', mono: true,
       how: 'You are given a number of seconds. Press Start, and the timer runs for two seconds and then <b>hides</b>. Press Stop when you think exactly that many seconds have passed. Three rounds; your score is how far off you were on average, so lower is better.',
       keys: 'Space or the button starts and stops.', run: runClock
+    },
+    walk: {
+      name: 'Blind Walk', trains: 'Spatial working memory', time: '~70 s', unit: 'of 5', higher: true,
+      glyph: '↑ ← ← ↓', mono: true,
+      how: 'A dot starts on a lit square of a 5×5 grid, then the grid goes blank. Arrows appear one at a time: <b>move the dot in your head</b>, one square per arrow. When the arrows stop, tap the square where the dot ended up. Five walks, each one step longer.',
+      keys: 'Tap or click the square where the dot ends.', run: runWalk
     },
     anagram: {
       name: 'Unscramble', trains: 'Verbal fluency', time: '60 s', unit: 'words', higher: true,
@@ -1622,6 +1636,80 @@ kbd {
     btn.addEventListener('click', press);
     onKey(e => { if (e.key === ' ') { e.preventDefault(); press(); } });
     setup();
+  }
+
+  // ---------- 5j. Blind walk ----------
+  // Track a hidden dot through a list of arrow moves on a 5x5 grid, then tap where it ends.
+  function runWalk(arena, done) {
+    const N = 5, ROUNDS = 5, STEP = 950;
+    const DIRS = [['↑', -1, 0, 'up'], ['↓', 1, 0, 'down'], ['←', 0, -1, 'left'], ['→', 0, 1, 'right']];
+    arena.innerHTML = `<div class="play">
+      <div class="walk-move" id="wm" aria-live="polite"></div>
+      <div class="walkgrid showing" id="wg" role="group" aria-label="Grid">${Array.from({ length: N * N }, (_, k) =>
+        `<button type="button" class="cell" data-k="${k}" aria-label="Row ${Math.floor(k / N) + 1}, column ${k % N + 1}"></button>`).join('')}</div>
+      <p class="hint" id="wh" aria-live="polite"></p>
+    </div>`;
+    const grid = $('#wg', arena), move = $('#wm', arena), hint = $('#wh', arena);
+    const cells = [...grid.children];
+    let r = 0, got = 0, end = -1, accepting = false;
+    const log = [];
+    timerLabel.textContent = 'Walk';
+    hudScore('0');
+
+    const reset = () => cells.forEach(c => { c.className = 'cell'; c.textContent = ''; });
+    const round = () => {
+      reset();
+      accepting = false;
+      grid.classList.add('showing');
+      const steps = 3 + r;
+      hudTimer(`${r + 1}/${ROUNDS}`);
+      let row = randInt(1, 3), col = randInt(1, 3);
+      const start = row * N + col;
+      const moves = [];
+      // Moves stay on the grid and never undo the step just taken, so every arrow matters.
+      while (moves.length < steps) {
+        const d = pick(DIRS), nr = row + d[1], nc = col + d[2];
+        const prev = moves[moves.length - 1];
+        if (nr < 0 || nr >= N || nc < 0 || nc >= N) continue;
+        if (prev && prev[1] === -d[1] && prev[2] === -d[2]) continue;
+        moves.push(d); row = nr; col = nc;
+      }
+      end = row * N + col;
+      cells[start].classList.add('start');
+      cells[start].textContent = '●';
+      move.textContent = '';
+      hint.textContent = `Remember the start. ${steps} moves coming.`;
+      later(() => { cells[start].className = 'cell'; cells[start].textContent = ''; hint.textContent = 'Move the dot in your head.'; }, 1600);
+      moves.forEach((d, k) => {
+        later(() => { move.textContent = d[0]; move.setAttribute('aria-label', d[3]); }, 2000 + k * STEP);
+        later(() => { move.textContent = ''; }, 2000 + k * STEP + STEP - 200);
+      });
+      later(() => {
+        accepting = true;
+        grid.classList.remove('showing');
+        hint.textContent = 'Where is the dot now? Tap its square.';
+      }, 2000 + steps * STEP);
+    };
+
+    grid.addEventListener('click', e => {
+      const b = e.target.closest('.cell');
+      if (!b || !accepting) return;
+      accepting = false;
+      grid.classList.add('showing');
+      const k = +b.dataset.k, ok = k === end;
+      if (ok) { got++; b.classList.add('odd-hit'); hint.textContent = 'Right square.'; }
+      else { b.classList.add('miss'); cells[end].classList.add('start'); cells[end].textContent = '●'; hint.textContent = 'Not there. The dot ended on the highlighted square.'; }
+      log.push(ok ? '✓' : '✗');
+      hudScore(String(got));
+      r++;
+      if (r >= ROUNDS) {
+        later(() => done({ score: got, detail: `Walks of 3 to 7 moves: ${log.join(' ')}. Picturing the dot sliding, not just reading arrows, makes it stick.` }), 1600);
+        return;
+      }
+      later(round, 1700);
+    });
+
+    round();
   }
 
   // ---------- 6. Anagrams ----------
