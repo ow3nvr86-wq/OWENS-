@@ -225,10 +225,30 @@ def spin(d=3.0):                         # a small metal top whirring on a table
     t = t_(d); f = 760 - 60 * t / max(d, 0.1); ph = 2 * np.pi * np.cumsum(f) / SR; fl = 0.6 + 0.4 * np.sin(2 * np.pi * (22 - 6 * t / max(d, 0.1)) * t)
     return (np.sin(ph) * 0.25 + bp(noise(d), 2500, 6000) * 0.08) * fl * env(len(t), 0.05, 0.6)
 def tick(d=0.05): return hp(noise(0.03), 2500) * env(int(0.03 * SR), 0.001, 0.02) + np.sin(2 * np.pi * 2400 * t_(0.03)) * np.exp(-t_(0.03) * 120) * 0.4
+def bell(d=3.0):                         # a big town bell: inharmonic partials (hum, prime, tierce, quint, nominal), slow decay
+    t = t_(d); f0 = 196.0; out = np.zeros(len(t))
+    for r, a_, k in [(0.5, 0.5, 0.7), (1.0, 0.8, 1.0), (1.2, 0.5, 1.4), (1.5, 0.35, 1.8), (2.0, 0.6, 2.2), (2.5, 0.25, 3.0), (3.0, 0.2, 3.6)]:
+        out += a_ * np.sin(2 * np.pi * f0 * r * t) * np.exp(-t * k)
+    return out * env(len(t), 0.003, 0.3) * 0.45
+def squeak(d=0.35):                      # a rodent squeak: a fast rising-falling chirp with vibrato
+    t = t_(d); f = 2200 + 900 * np.sin(np.pi * t / d) + 120 * np.sin(2 * np.pi * 38 * t)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * t / d) ** 0.6 * 0.5
+def thud(d=0.9):                         # a giant footstep: a low thump plus ground rumble
+    t = t_(d); return (np.sin(2 * np.pi * (48 - 18 * t) * t) * np.exp(-t * 7) * 1.4 + lp(noise(d), 90, 3) * 1.6 * np.exp(-t * 4))
+def sniff(d=0.6):                        # two quick sniffs: band-passed noise bursts
+    out = np.zeros(int(d * SR))
+    for k in range(2): put(out, bp(noise(0.16), 900, 3500) * env(int(0.16 * SR), 0.02, 0.1) * 0.9, k * 0.2)
+    return out
+def chew(d=2.0):                         # crunchy chewing: noise crunches at about 3 per second with a low jaw thump
+    out = np.zeros(int(d * SR)); n = int(d * 3.2)
+    for k in range(n):
+        at = k / 3.2 + rng.uniform(-0.03, 0.03); put(out, bp(noise(0.12), 1500, 6000) * env(int(0.12 * SR), 0.005, 0.08) * 0.7, at)
+        put(out, np.sin(2 * np.pi * 110 * t_(0.08)) * np.exp(-t_(0.08) * 40) * 0.4, at)
+    return out
 SFX = dict(whoosh=whoosh, boing=boing, knock=knock, ting=ting, gulp=gulp, tada=tada, sting=sting, fuse=fuse, volley=volley, boom=boom,
            charge=charge, scramble=scramble, sneeze=sneeze, drums=drums, march=march_steps, pop=pop,
            siren=siren, engine=engine, skid=skid, punch=punch, scratch=scratch, spawn=spawn, crash=crash, cuffs=cuffs,
-           wind=wind, crackle=crackle, alarm=alarm, slam=slam, slams=slams, lock=locks, beep=beep, counter=counter, glitch=glitch, creak=creak, hum=hum, gust=gust, rumble=rumble, spin=spin, tick=tick)
+           wind=wind, crackle=crackle, alarm=alarm, slam=slam, slams=slams, lock=locks, beep=beep, counter=counter, glitch=glitch, creak=creak, hum=hum, gust=gust, rumble=rumble, spin=spin, tick=tick, bell=bell, squeak=squeak, thud=thud, sniff=sniff, chew=chew)
 
 M = S.get('music', {})
 if M.get('segments'):                                                    # several cues: [{style, bpm, from, to, gain}] (seconds), short fades
