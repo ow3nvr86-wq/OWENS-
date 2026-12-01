@@ -1,0 +1,913 @@
+{
+ "duration": 61.715,
+ "fps": 30,
+ "frames": 1851,
+ "words": [
+  {
+   "word": "Everyone",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.48
+  },
+  {
+   "word": "in",
+   "line": 0,
+   "start": 0.48,
+   "end": 0.72
+  },
+  {
+   "word": "Glowmoor",
+   "line": 0,
+   "start": 0.72,
+   "end": 1.14
+  },
+  {
+   "word": "keeps",
+   "line": 0,
+   "start": 1.14,
+   "end": 1.42
+  },
+  {
+   "word": "their",
+   "line": 0,
+   "start": 1.42,
+   "end": 1.66
+  },
+  {
+   "word": "porch",
+   "line": 0,
+   "start": 1.66,
+   "end": 1.94
+  },
+  {
+   "word": "light",
+   "line": 0,
+   "start": 1.94,
+   "end": 2.16
+  },
+  {
+   "word": "on.",
+   "line": 0,
+   "start": 2.16,
+   "end": 2.48
+  },
+  {
+   "word": "All",
+   "line": 0,
+   "start": 2.926,
+   "end": 3.1
+  },
+  {
+   "word": "night.",
+   "line": 0,
+   "start": 3.1,
+   "end": 3.48
+  },
+  {
+   "word": "Every",
+   "line": 0,
+   "start": 3.48,
+   "end": 4.32
+  },
+  {
+   "word": "night.",
+   "line": 0,
+   "start": 4.32,
+   "end": 4.64
+  },
+  {
+   "word": "You",
+   "line": 1,
+   "start": 5.431,
+   "end": 5.54
+  },
+  {
+   "word": "just",
+   "line": 1,
+   "start": 5.54,
+   "end": 5.84
+  },
+  {
+   "word": "moved",
+   "line": 1,
+   "start": 5.84,
+   "end": 6.12
+  },
+  {
+   "word": "in.",
+   "line": 1,
+   "start": 6.12,
+   "end": 6.46
+  },
+  {
+   "word": "The",
+   "line": 1,
+   "start": 6.892,
+   "end": 7.02
+  },
+  {
+   "word": "old",
+   "line": 1,
+   "start": 7.02,
+   "end": 7.18
+  },
+  {
+   "word": "lady",
+   "line": 1,
+   "start": 7.18,
+   "end": 7.4
+  },
+  {
+   "word": "next",
+   "line": 1,
+   "start": 7.4,
+   "end": 7.7
+  },
+  {
+   "word": "door",
+   "line": 1,
+   "start": 7.7,
+   "end": 7.98
+  },
+  {
+   "word": "hands",
+   "line": 1,
+   "start": 7.98,
+   "end": 8.3
+  },
+  {
+   "word": "you",
+   "line": 1,
+   "start": 8.3,
+   "end": 8.44
+  },
+  {
+   "word": "a",
+   "line": 1,
+   "start": 8.44,
+   "end": 8.58
+  },
+  {
+   "word": "box",
+   "line": 1,
+   "start": 8.58,
+   "end": 8.76
+  },
+  {
+   "word": "of",
+   "line": 1,
+   "start": 8.76,
+   "end": 8.94
+  },
+  {
+   "word": "light",
+   "line": 1,
+   "start": 8.94,
+   "end": 9.2
+  },
+  {
+   "word": "bulbs",
+   "line": 1,
+   "start": 9.2,
+   "end": 9.46
+  },
+  {
+   "word": "and",
+   "line": 1,
+   "start": 9.46,
+   "end": 9.72
+  },
+  {
+   "word": "whispers,",
+   "line": 1,
+   "start": 9.72,
+   "end": 10.08
+  },
+  {
+   "word": "\"If",
+   "line": 1,
+   "start": 10.08,
+   "end": 10.84
+  },
+  {
+   "word": "your",
+   "line": 1,
+   "start": 10.84,
+   "end": 10.98
+  },
+  {
+   "word": "light",
+   "line": 1,
+   "start": 10.98,
+   "end": 11.26
+  },
+  {
+   "word": "ever",
+   "line": 1,
+   "start": 11.26,
+   "end": 11.56
+  },
+  {
+   "word": "goes",
+   "line": 1,
+   "start": 11.56,
+   "end": 11.82
+  },
+  {
+   "word": "out...",
+   "line": 1,
+   "start": 11.82,
+   "end": 12.2
+  },
+  {
+   "word": "don't",
+   "line": 1,
+   "start": 12.88,
+   "end": 13.213
+  },
+  {
+   "word": "answer",
+   "line": 1,
+   "start": 13.213,
+   "end": 13.553
+  },
+  {
+   "word": "the",
+   "line": 1,
+   "start": 13.553,
+   "end": 13.793
+  },
+  {
+   "word": "knock.\"",
+   "line": 1,
+   "start": 13.793,
+   "end": 14.913
+  },
+  {
+   "word": "At",
+   "line": 2,
+   "start": 14.913,
+   "end": 15.153
+  },
+  {
+   "word": "midnight,",
+   "line": 2,
+   "start": 15.153,
+   "end": 15.953
+  },
+  {
+   "word": "the",
+   "line": 2,
+   "start": 15.914,
+   "end": 16.033
+  },
+  {
+   "word": "whole",
+   "line": 2,
+   "start": 16.033,
+   "end": 16.313
+  },
+  {
+   "word": "town",
+   "line": 2,
+   "start": 16.313,
+   "end": 16.673
+  },
+  {
+   "word": "goes",
+   "line": 2,
+   "start": 16.673,
+   "end": 16.953
+  },
+  {
+   "word": "quiet.",
+   "line": 2,
+   "start": 16.953,
+   "end": 18.113
+  },
+  {
+   "word": "Then",
+   "line": 2,
+   "start": 18.087,
+   "end": 18.293
+  },
+  {
+   "word": "you",
+   "line": 2,
+   "start": 18.293,
+   "end": 18.493
+  },
+  {
+   "word": "hear",
+   "line": 2,
+   "start": 18.493,
+   "end": 18.693
+  },
+  {
+   "word": "it.",
+   "line": 2,
+   "start": 18.693,
+   "end": 19.793
+  },
+  {
+   "word": "Knock.",
+   "line": 2,
+   "start": 19.509,
+   "end": 20.273
+  },
+  {
+   "word": "Knock.",
+   "line": 2,
+   "start": 20.15,
+   "end": 20.913
+  },
+  {
+   "word": "Knock.",
+   "line": 2,
+   "start": 20.786,
+   "end": 21.773
+  },
+  {
+   "word": "Through",
+   "line": 3,
+   "start": 21.761,
+   "end": 21.973
+  },
+  {
+   "word": "the",
+   "line": 3,
+   "start": 21.973,
+   "end": 22.153
+  },
+  {
+   "word": "window,",
+   "line": 3,
+   "start": 22.153,
+   "end": 22.813
+  },
+  {
+   "word": "you",
+   "line": 3,
+   "start": 22.765,
+   "end": 22.913
+  },
+  {
+   "word": "see",
+   "line": 3,
+   "start": 22.913,
+   "end": 23.213
+  },
+  {
+   "word": "him.",
+   "line": 3,
+   "start": 23.213,
+   "end": 24.093
+  },
+  {
+   "word": "Mister",
+   "line": 3,
+   "start": 23.956,
+   "end": 24.733
+  },
+  {
+   "word": "Knock.",
+   "line": 3,
+   "start": 24.733,
+   "end": 25.113
+  },
+  {
+   "word": "Taller",
+   "line": 3,
+   "start": 25.378,
+   "end": 25.778
+  },
+  {
+   "word": "than",
+   "line": 3,
+   "start": 25.778,
+   "end": 25.898
+  },
+  {
+   "word": "the",
+   "line": 3,
+   "start": 25.898,
+   "end": 26.058
+  },
+  {
+   "word": "street",
+   "line": 3,
+   "start": 26.058,
+   "end": 26.338
+  },
+  {
+   "word": "lamps.",
+   "line": 3,
+   "start": 26.338,
+   "end": 27.218
+  },
+  {
+   "word": "Long",
+   "line": 3,
+   "start": 27.218,
+   "end": 27.378
+  },
+  {
+   "word": "arms",
+   "line": 3,
+   "start": 27.378,
+   "end": 27.898
+  },
+  {
+   "word": "dragging",
+   "line": 3,
+   "start": 27.898,
+   "end": 28.318
+  },
+  {
+   "word": "down",
+   "line": 3,
+   "start": 28.318,
+   "end": 28.658
+  },
+  {
+   "word": "the",
+   "line": 3,
+   "start": 28.658,
+   "end": 28.838
+  },
+  {
+   "word": "road.",
+   "line": 3,
+   "start": 28.838,
+   "end": 29.638
+  },
+  {
+   "word": "He",
+   "line": 4,
+   "start": 29.664,
+   "end": 29.778
+  },
+  {
+   "word": "walks",
+   "line": 4,
+   "start": 29.778,
+   "end": 29.998
+  },
+  {
+   "word": "right",
+   "line": 4,
+   "start": 29.998,
+   "end": 30.358
+  },
+  {
+   "word": "past",
+   "line": 4,
+   "start": 30.358,
+   "end": 30.678
+  },
+  {
+   "word": "every",
+   "line": 4,
+   "start": 30.678,
+   "end": 31.238
+  },
+  {
+   "word": "bright",
+   "line": 4,
+   "start": 31.238,
+   "end": 31.558
+  },
+  {
+   "word": "porch.",
+   "line": 4,
+   "start": 31.558,
+   "end": 32.438
+  },
+  {
+   "word": "He",
+   "line": 4,
+   "start": 32.468,
+   "end": 32.538
+  },
+  {
+   "word": "doesn't",
+   "line": 4,
+   "start": 32.538,
+   "end": 32.758
+  },
+  {
+   "word": "even",
+   "line": 4,
+   "start": 32.758,
+   "end": 32.958
+  },
+  {
+   "word": "look.",
+   "line": 4,
+   "start": 32.958,
+   "end": 33.998
+  },
+  {
+   "word": "Until",
+   "line": 5,
+   "start": 33.968,
+   "end": 34.418
+  },
+  {
+   "word": "house",
+   "line": 5,
+   "start": 34.418,
+   "end": 34.698
+  },
+  {
+   "word": "number",
+   "line": 5,
+   "start": 34.698,
+   "end": 35.038
+  },
+  {
+   "word": "nine.",
+   "line": 5,
+   "start": 35.038,
+   "end": 36.078
+  },
+  {
+   "word": "Their",
+   "line": 5,
+   "start": 36.078,
+   "end": 36.218
+  },
+  {
+   "word": "bulb",
+   "line": 5,
+   "start": 36.218,
+   "end": 36.478
+  },
+  {
+   "word": "flickers...",
+   "line": 5,
+   "start": 36.478,
+   "end": 37.438
+  },
+  {
+   "word": "and",
+   "line": 5,
+   "start": 37.684,
+   "end": 37.464
+  },
+  {
+   "word": "goes",
+   "line": 5,
+   "start": 37.464,
+   "end": 37.944
+  },
+  {
+   "word": "out.",
+   "line": 5,
+   "start": 37.944,
+   "end": 39.144
+  },
+  {
+   "word": "Knock.",
+   "line": 6,
+   "start": 38.864,
+   "end": 39.704
+  },
+  {
+   "word": "Knock.",
+   "line": 6,
+   "start": 39.505,
+   "end": 40.224
+  },
+  {
+   "word": "Knock.",
+   "line": 6,
+   "start": 40.145,
+   "end": 40.944
+  },
+  {
+   "word": "The",
+   "line": 7,
+   "start": 41.069,
+   "end": 41.144
+  },
+  {
+   "word": "door",
+   "line": 7,
+   "start": 41.144,
+   "end": 41.404
+  },
+  {
+   "word": "opens",
+   "line": 7,
+   "start": 41.404,
+   "end": 41.864
+  },
+  {
+   "word": "by",
+   "line": 7,
+   "start": 41.864,
+   "end": 42.164
+  },
+  {
+   "word": "itself.",
+   "line": 7,
+   "start": 42.164,
+   "end": 42.584
+  },
+  {
+   "word": "And",
+   "line": 7,
+   "start": 42.584,
+   "end": 43.204
+  },
+  {
+   "word": "the",
+   "line": 7,
+   "start": 43.204,
+   "end": 43.324
+  },
+  {
+   "word": "whole",
+   "line": 7,
+   "start": 43.324,
+   "end": 43.664
+  },
+  {
+   "word": "family",
+   "line": 7,
+   "start": 43.664,
+   "end": 44.064
+  },
+  {
+   "word": "is",
+   "line": 7,
+   "start": 44.064,
+   "end": 44.484
+  },
+  {
+   "word": "gone.",
+   "line": 7,
+   "start": 44.784,
+   "end": 45.644
+  },
+  {
+   "word": "In",
+   "line": 8,
+   "start": 45.717,
+   "end": 45.804
+  },
+  {
+   "word": "the",
+   "line": 8,
+   "start": 45.804,
+   "end": 45.924
+  },
+  {
+   "word": "morning,",
+   "line": 8,
+   "start": 45.924,
+   "end": 46.544
+  },
+  {
+   "word": "nobody",
+   "line": 8,
+   "start": 46.626,
+   "end": 46.864
+  },
+  {
+   "word": "talks",
+   "line": 8,
+   "start": 46.864,
+   "end": 47.204
+  },
+  {
+   "word": "about",
+   "line": 8,
+   "start": 47.204,
+   "end": 47.504
+  },
+  {
+   "word": "it.",
+   "line": 8,
+   "start": 47.504,
+   "end": 48.024
+  },
+  {
+   "word": "They",
+   "line": 8,
+   "start": 48.048,
+   "end": 48.144
+  },
+  {
+   "word": "just",
+   "line": 8,
+   "start": 48.144,
+   "end": 48.304
+  },
+  {
+   "word": "buy",
+   "line": 8,
+   "start": 48.304,
+   "end": 48.564
+  },
+  {
+   "word": "more",
+   "line": 8,
+   "start": 48.564,
+   "end": 48.764
+  },
+  {
+   "word": "light",
+   "line": 8,
+   "start": 48.764,
+   "end": 48.984
+  },
+  {
+   "word": "bulbs.",
+   "line": 8,
+   "start": 48.984,
+   "end": 49.704
+  },
+  {
+   "word": "That",
+   "line": 9,
+   "start": 50.009,
+   "end": 50.234
+  },
+  {
+   "word": "night,",
+   "line": 9,
+   "start": 50.234,
+   "end": 50.774
+  },
+  {
+   "word": "you",
+   "line": 9,
+   "start": 50.783,
+   "end": 50.894
+  },
+  {
+   "word": "check",
+   "line": 9,
+   "start": 50.894,
+   "end": 51.094
+  },
+  {
+   "word": "your",
+   "line": 9,
+   "start": 51.094,
+   "end": 51.274
+  },
+  {
+   "word": "porch",
+   "line": 9,
+   "start": 51.274,
+   "end": 51.514
+  },
+  {
+   "word": "light.",
+   "line": 9,
+   "start": 51.514,
+   "end": 52.234
+  },
+  {
+   "word": "It's",
+   "line": 9,
+   "start": 52.289,
+   "end": 52.454
+  },
+  {
+   "word": "on.",
+   "line": 9,
+   "start": 52.454,
+   "end": 53.214
+  },
+  {
+   "word": "You",
+   "line": 9,
+   "start": 53.209,
+   "end": 53.314
+  },
+  {
+   "word": "smile",
+   "line": 9,
+   "start": 53.314,
+   "end": 53.674
+  },
+  {
+   "word": "and",
+   "line": 9,
+   "start": 53.674,
+   "end": 54.034
+  },
+  {
+   "word": "go",
+   "line": 9,
+   "start": 54.034,
+   "end": 54.194
+  },
+  {
+   "word": "to",
+   "line": 9,
+   "start": 54.194,
+   "end": 54.334
+  },
+  {
+   "word": "bed.",
+   "line": 9,
+   "start": 54.334,
+   "end": 55.154
+  },
+  {
+   "word": "Then",
+   "line": 10,
+   "start": 55.226,
+   "end": 55.434
+  },
+  {
+   "word": "the",
+   "line": 10,
+   "start": 55.434,
+   "end": 55.614
+  },
+  {
+   "word": "power",
+   "line": 10,
+   "start": 55.614,
+   "end": 55.934
+  },
+  {
+   "word": "goes",
+   "line": 10,
+   "start": 55.934,
+   "end": 56.214
+  },
+  {
+   "word": "out.",
+   "line": 10,
+   "start": 56.214,
+   "end": 56.874
+  },
+  {
+   "word": "In",
+   "line": 10,
+   "start": 56.923,
+   "end": 57.014
+  },
+  {
+   "word": "the",
+   "line": 10,
+   "start": 57.014,
+   "end": 57.154
+  },
+  {
+   "word": "whole",
+   "line": 10,
+   "start": 57.154,
+   "end": 57.454
+  },
+  {
+   "word": "town.",
+   "line": 10,
+   "start": 57.454,
+   "end": 58.454
+  },
+  {
+   "word": "And",
+   "line": 11,
+   "start": 58.475,
+   "end": 58.554
+  },
+  {
+   "word": "from",
+   "line": 11,
+   "start": 58.554,
+   "end": 58.734
+  },
+  {
+   "word": "downstairs...",
+   "line": 11,
+   "start": 58.734,
+   "end": 60.294
+  },
+  {
+   "word": "Knock.",
+   "line": 11,
+   "start": 60.065,
+   "end": 60.714
+  },
+  {
+   "word": "Knock.",
+   "line": 11,
+   "start": 60.708,
+   "end": 61.414
+  },
+  {
+   "word": "Knock.",
+   "line": 11,
+   "start": 61.346,
+   "end": 61.694
+  }
+ ]
+}
