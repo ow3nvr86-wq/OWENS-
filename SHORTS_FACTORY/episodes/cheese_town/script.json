@@ -1,0 +1,356 @@
+{
+ "title": "Brickhollow",
+ "fps": 60,
+ "tail": 1.2,
+ "charStyle": "rc",
+ "sprites": "props",
+ "features": {
+  "depth": false,
+  "motionBlur": false,
+  "rigV2": true,
+  "lipSync": false,
+  "crowdFX": false
+ },
+ "caption_y": 0.7,
+ "caption_case": "lower",
+ "caption_size": 80,
+ "grade": "brightness(1.06) saturate(1.3) contrast(1.05)",
+ "thumbnail_cue": 25.42,
+ "music": {
+  "level_db": -25,
+  "segments": [
+   {
+    "file": "music/six_forty_seven.mp3",
+    "offset": 0.0,
+    "fadeIn": 0.8,
+    "fadeOut": 1.5,
+    "from": 0.0,
+    "to": 58.826
+   }
+  ]
+ },
+ "cast": {},
+ "scenes": [
+  {
+   "cue": "Everyone",
+   "bgseq": {
+    "dir": "oneshot"
+   },
+   "transition": "cut",
+   "characters": [],
+   "fx": [
+    {
+     "type": "callout",
+     "at": 11.91,
+     "dur": 2.0,
+     "x": 0.5,
+     "y": 0.16,
+     "text": "9:00 PM",
+     "sub": "THE BELL",
+     "size": 96,
+     "edge": "#ffd21e"
+    },
+    {
+     "type": "title",
+     "at": 24.77,
+     "untilAt": 26.753999999999998,
+     "text": "OLD WHISKERS",
+     "size": 150,
+     "y": 0.17
+    },
+    {
+     "type": "callout",
+     "at": 35.720000000000006,
+     "dur": 1.8,
+     "x": 0.5,
+     "y": 0.16,
+     "text": "HOUSE #7",
+     "sub": "NO CHEESE",
+     "size": 100,
+     "edge": "#ff4a3d"
+    },
+    {
+     "type": "callout",
+     "at": 42.714000000000006,
+     "dur": 2.0,
+     "x": 0.5,
+     "y": 0.16,
+     "text": "THE NEXT MORNING",
+     "size": 84,
+     "edge": "#7ad1ff"
+    },
+    {
+     "type": "flash",
+     "at": 41.754,
+     "dur": 0.3,
+     "amount": 0.55
+    },
+    {
+     "type": "darken",
+     "at": 0.0,
+     "keys": [
+      {
+       "at": 57.580999999999996,
+       "a": 0.0
+      },
+      {
+       "at": 58.381,
+       "a": 1.0
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.05,
+     "gain": 0.4
+    },
+    {
+     "type": "pop",
+     "at": 1.96,
+     "gain": 0.4
+    },
+    {
+     "type": "ting",
+     "at": 7.82,
+     "gain": 0.4
+    },
+    {
+     "type": "bell",
+     "at": 12.98,
+     "gain": 0.9
+    },
+    {
+     "type": "slams",
+     "at": 14.229000000000001,
+     "gain": 0.6
+    },
+    {
+     "type": "lock",
+     "at": 14.76,
+     "gain": 0.6
+    },
+    {
+     "type": "crackle",
+     "at": 15.94,
+     "gain": 0.25
+    },
+    {
+     "type": "thud",
+     "at": 17.406,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 18.326,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 19.246,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 20.166,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 21.086,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 22.006,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 22.926,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 23.846,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 24.766,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 25.686,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 26.606,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 27.526,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 28.445999999999998,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 29.366,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 33.966,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 34.885999999999996,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 35.806,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 36.726,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 37.646,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 38.566,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 39.486000000000004,
+     "gain": 0.85
+    },
+    {
+     "type": "thud",
+     "at": 40.406,
+     "gain": 0.85
+    },
+    {
+     "type": "squeak",
+     "at": 20.434,
+     "gain": 0.45
+    },
+    {
+     "type": "squeak",
+     "at": 21.35,
+     "gain": 0.5
+    },
+    {
+     "type": "creak",
+     "at": 22.88,
+     "gain": 0.3
+    },
+    {
+     "type": "sting",
+     "at": 24.82,
+     "gain": 0.55
+    },
+    {
+     "type": "sniff",
+     "at": 31.574,
+     "gain": 0.7
+    },
+    {
+     "type": "gulp",
+     "at": 33.07,
+     "gain": 0.6
+    },
+    {
+     "type": "sting",
+     "at": 35.77,
+     "gain": 0.4
+    },
+    {
+     "type": "sniff",
+     "at": 39.13,
+     "gain": 0.7
+    },
+    {
+     "type": "rumble",
+     "at": 40.514,
+     "dur": 2.2,
+     "gain": 0.9
+    },
+    {
+     "type": "whoosh",
+     "at": 40.714,
+     "dur": 1.2,
+     "gain": 0.9
+    },
+    {
+     "type": "crash",
+     "at": 41.854,
+     "gain": 0.6
+    },
+    {
+     "type": "gulp",
+     "at": 42.354,
+     "gain": 0.7
+    },
+    {
+     "type": "wind",
+     "at": 42.714000000000006,
+     "dur": 4.5,
+     "gain": 0.15
+    },
+    {
+     "type": "creak",
+     "at": 47.349,
+     "gain": 0.3
+    },
+    {
+     "type": "slam",
+     "at": 49.833999999999996,
+     "gain": 0.5
+    },
+    {
+     "type": "lock",
+     "at": 50.134,
+     "gain": 0.6
+    },
+    {
+     "type": "tick",
+     "at": 51.594,
+     "gain": 0.8
+    },
+    {
+     "type": "bell",
+     "at": 52.494,
+     "gain": 0.9
+    },
+    {
+     "type": "sting",
+     "at": 55.121,
+     "gain": 0.5
+    },
+    {
+     "type": "chew",
+     "at": 56.461,
+     "dur": 2.2,
+     "gain": 0.8
+    }
+   ]
+  }
+ ]
+}
