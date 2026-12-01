@@ -742,8 +742,12 @@ print('tracks written', NF, flush=True)
 
 sc.render.use_persistent_data = True
 LIST = [int(v) for v in (arg('--list', '') or '').split(',') if v]
+if arg('--listfile', ''): LIST = [int(v) for v in open(arg('--listfile', '')).read().split()]
 if LIST:
-    for f in LIST: sc.frame_set(f); sc.render.filepath = os.path.join(OUT, 'f%04d.jpg' % f); bpy.ops.render.render(write_still=True)
+    for f in LIST:
+        fp = os.path.join(OUT, 'f%04d.jpg' % f)
+        if os.path.exists(fp) and os.path.getsize(fp) > 0: continue      # resumable
+        sc.frame_set(f); sc.render.filepath = fp; bpy.ops.render.render(write_still=True)
     print('list done', flush=True)
 elif '--tracks-only' not in argv:
     sc.frame_start, sc.frame_end = START, END
