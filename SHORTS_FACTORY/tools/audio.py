@@ -245,10 +245,24 @@ def chew(d=2.0):                         # crunchy chewing: noise crunches at ab
         at = k / 3.2 + rng.uniform(-0.03, 0.03); put(out, bp(noise(0.12), 1500, 6000) * env(int(0.12 * SR), 0.005, 0.08) * 0.7, at)
         put(out, np.sin(2 * np.pi * 110 * t_(0.08)) * np.exp(-t_(0.08) * 40) * 0.4, at)
     return out
+def doorknock(d=0.6):                    # one heavy knuckle knock on a wooden door: a low body thump plus a short wood click
+    t = t_(d); body = np.sin(2 * np.pi * (95 - 25 * t) * t) * np.exp(-t * 22) * 1.2
+    click = bp(noise(d), 700, 3200) * np.exp(-t * 70) * 0.9; ring = np.sin(2 * np.pi * 210 * t) * np.exp(-t * 30) * 0.35
+    return body + click + ring
+def buzz(d=1.8):                         # a dying bulb: mains hum that stutters with dropouts and little clicks
+    t = t_(d); x = (np.sin(2 * np.pi * 120 * t) + 0.5 * np.sign(np.sin(2 * np.pi * 240 * t)) * 0.3) * 0.3
+    gate = np.repeat((rng.random(int(d * 40) + 1) > 0.35).astype(float), int(SR / 40) + 1)[:len(t)]
+    clicks = bp(noise(d), 1500, 6000) * (rng.random(len(t)) > 0.9993) * 4
+    return (x * gate + clicks) * env(len(t), 0.01, 0.05)
+def scrape(d=2.0):                       # knuckles dragging on asphalt: rough band noise with a slow wobble
+    t = t_(d); return bp(noise(d), 250, 2200) * (0.55 + 0.45 * np.abs(np.sin(2 * np.pi * 0.9 * t))) * env(len(t), 0.2, 0.4) * 0.6
+def powerdown(d=1.6):                    # the town's power failing: a falling hum and a thunk
+    t = t_(d); f = 120 * np.exp(-t * 1.4) + 25; x = np.sin(2 * np.pi * np.cumsum(f) / SR) * env(len(t), 0.01, 0.4) * 0.6
+    x[:int(0.25 * SR)] += lp(noise(0.25), 200) * np.exp(-t_(0.25) * 12) * 1.5; return x
 SFX = dict(whoosh=whoosh, boing=boing, knock=knock, ting=ting, gulp=gulp, tada=tada, sting=sting, fuse=fuse, volley=volley, boom=boom,
            charge=charge, scramble=scramble, sneeze=sneeze, drums=drums, march=march_steps, pop=pop,
            siren=siren, engine=engine, skid=skid, punch=punch, scratch=scratch, spawn=spawn, crash=crash, cuffs=cuffs,
-           wind=wind, crackle=crackle, alarm=alarm, slam=slam, slams=slams, lock=locks, beep=beep, counter=counter, glitch=glitch, creak=creak, hum=hum, gust=gust, rumble=rumble, spin=spin, tick=tick, bell=bell, squeak=squeak, thud=thud, sniff=sniff, chew=chew)
+           wind=wind, crackle=crackle, alarm=alarm, slam=slam, slams=slams, lock=locks, beep=beep, counter=counter, glitch=glitch, creak=creak, hum=hum, gust=gust, rumble=rumble, spin=spin, tick=tick, bell=bell, squeak=squeak, thud=thud, sniff=sniff, chew=chew, doorknock=doorknock, buzz=buzz, scrape=scrape, powerdown=powerdown)
 
 M = S.get('music', {})
 if M.get('segments'):                                                    # several cues: [{style, bpm, from, to, gain}] (seconds), short fades
