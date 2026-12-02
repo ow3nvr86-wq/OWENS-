@@ -1,0 +1,479 @@
+{
+ "title": "Glowmoor",
+ "fps": 60,
+ "tail": 1.8,
+ "charStyle": "rc",
+ "sprites": "props",
+ "features": {
+  "depth": false,
+  "motionBlur": false,
+  "rigV2": true,
+  "lipSync": false,
+  "crowdFX": false
+ },
+ "caption_y": 0.7,
+ "caption_case": "lower",
+ "caption_size": 80,
+ "grade": "brightness(1.06) saturate(1.3) contrast(1.05)",
+ "thumbnail_cue": 24.556,
+ "music": {
+  "level_db": -25,
+  "segments": [
+   {
+    "file": "music/six_forty_seven.mp3",
+    "offset": 0.0,
+    "fadeIn": 0.8,
+    "fadeOut": 1.5,
+    "from": 0.0,
+    "to": 63.515
+   }
+  ]
+ },
+ "cast": {},
+ "scenes": [
+  {
+   "cue": "Everyone",
+   "bgseq": {
+    "dir": "oneshot"
+   },
+   "transition": "cut",
+   "characters": [],
+   "fx": [
+    {
+     "type": "callout",
+     "at": 15.103,
+     "dur": 2.0,
+     "x": 0.5,
+     "y": 0.16,
+     "text": "12:00 AM",
+     "sub": "MIDNIGHT",
+     "size": 96,
+     "edge": "#7ad1ff"
+    },
+    {
+     "type": "title",
+     "at": 23.906,
+     "untilAt": 26.378,
+     "text": "MISTER KNOCK",
+     "size": 140,
+     "y": 0.17
+    },
+    {
+     "type": "callout",
+     "at": 34.988,
+     "dur": 1.9,
+     "x": 0.5,
+     "y": 0.16,
+     "text": "HOUSE #9",
+     "size": 100,
+     "edge": "#ffd21e"
+    },
+    {
+     "type": "callout",
+     "at": 45.516999999999996,
+     "dur": 2.0,
+     "x": 0.5,
+     "y": 0.16,
+     "text": "THE NEXT MORNING",
+     "size": 84,
+     "edge": "#7ad1ff"
+    },
+    {
+     "type": "flash",
+     "at": 56.164,
+     "dur": 0.15,
+     "amount": 0.25
+    },
+    {
+     "type": "darken",
+     "at": 0.0,
+     "keys": [
+      {
+       "at": 62.615,
+       "a": 0.0
+      },
+      {
+       "at": 63.315,
+       "a": 1.0
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "type": "whoosh",
+     "at": 0.05,
+     "gain": 0.35
+    },
+    {
+     "type": "ting",
+     "at": 9.2,
+     "gain": 0.35
+    },
+    {
+     "type": "sting",
+     "at": 12.88,
+     "gain": 0.35
+    },
+    {
+     "type": "tick",
+     "at": 15.053,
+     "gain": 0.7
+    },
+    {
+     "type": "wind",
+     "at": 15.914,
+     "dur": 3.0,
+     "gain": 0.25
+    },
+    {
+     "type": "sting",
+     "at": 23.956,
+     "gain": 0.55
+    },
+    {
+     "type": "scrape",
+     "at": 27.118,
+     "dur": 2.4,
+     "gain": 0.55
+    },
+    {
+     "type": "buzz",
+     "at": 36.428000000000004,
+     "dur": 1.5660000000000012,
+     "gain": 0.6
+    },
+    {
+     "type": "pop",
+     "at": 37.944,
+     "gain": 0.4
+    },
+    {
+     "type": "creak",
+     "at": 41.304,
+     "dur": 1.6,
+     "gain": 0.55
+    },
+    {
+     "type": "gust",
+     "at": 44.184,
+     "dur": 2.0,
+     "gain": 0.35
+    },
+    {
+     "type": "wind",
+     "at": 45.516999999999996,
+     "dur": 4.0,
+     "gain": 0.12
+    },
+    {
+     "type": "ting",
+     "at": 52.389,
+     "gain": 0.3
+    },
+    {
+     "type": "powerdown",
+     "at": 55.864,
+     "dur": 1.6,
+     "gain": 0.8
+    },
+    {
+     "type": "sting",
+     "at": 58.734,
+     "gain": 0.45
+    },
+    {
+     "type": "creak",
+     "at": 61.696,
+     "dur": 1.4,
+     "gain": 0.6
+    },
+    {
+     "type": "sting",
+     "at": 62.245999999999995,
+     "gain": 0.55
+    },
+    {
+     "type": "doorknock",
+     "at": 19.509,
+     "gain": 1.0
+    },
+    {
+     "type": "doorknock",
+     "at": 20.15,
+     "gain": 1.0
+    },
+    {
+     "type": "doorknock",
+     "at": 20.786,
+     "gain": 1.0
+    },
+    {
+     "type": "doorknock",
+     "at": 38.864,
+     "gain": 1.0
+    },
+    {
+     "type": "doorknock",
+     "at": 39.505,
+     "gain": 1.0
+    },
+    {
+     "type": "doorknock",
+     "at": 40.145,
+     "gain": 1.0
+    },
+    {
+     "type": "doorknock",
+     "at": 60.065,
+     "gain": 1.0
+    },
+    {
+     "type": "doorknock",
+     "at": 60.708,
+     "gain": 1.0
+    },
+    {
+     "type": "doorknock",
+     "at": 61.346,
+     "gain": 1.0
+    },
+    {
+     "type": "thud",
+     "at": 21.967,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 22.25,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 22.533,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 22.833,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 23.117,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 23.417,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 23.7,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 24.0,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 24.3,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 24.6,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 24.917,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 25.217,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 25.567,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 25.917,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 26.283,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 26.633,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 27.0,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 27.367,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 27.733,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 28.1,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 28.483,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 28.85,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 29.233,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 29.6,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 29.933,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 30.267,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 30.6,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 30.933,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 31.267,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 31.6,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 31.933,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 32.267,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 32.6,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 32.917,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 33.233,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 33.55,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 33.867,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 34.2,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 34.55,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 34.883,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 35.233,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 35.567,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 35.733,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 35.833,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 57.15,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 57.617,
+     "gain": 0.55
+    },
+    {
+     "type": "thud",
+     "at": 58.1,
+     "gain": 0.55
+    }
+   ]
+  }
+ ]
+}
