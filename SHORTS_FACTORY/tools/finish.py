@@ -20,7 +20,10 @@ if abs(I0 + 14) > 0.4:
     run('ffmpeg', '-y', '-hide_banner', '-i', os.path.join(A, 'master.wav'), '-af', 'volume=%.2fdB,alimiter=limit=0.84:level=false' % (-14 - I0), '-ar', '48000', os.path.join(A, 'master2.wav'))
     os.replace(os.path.join(A, 'master2.wav'), os.path.join(A, 'master.wav'))
 out = os.path.join(EP, 'final.mp4')
-run('ffmpeg', '-y', '-hide_banner', '-framerate', str(FPS), '-i', os.path.join(W, 'frames', 'f%05d.jpg'), '-i', os.path.join(A, 'master.wav'),
+# SEGMENTS=<concat list> encodes from pre-encoded chunk videos instead of work/frames (when disk is too tight to hold every composited frame)
+SEG = os.environ.get('SEGMENTS')
+vin = ['-f', 'concat', '-safe', '0', '-i', SEG] if SEG else ['-framerate', str(FPS), '-i', os.path.join(W, 'frames', 'f%05d.jpg')]
+run('ffmpeg', '-y', '-hide_banner', *vin, '-i', os.path.join(A, 'master.wav'),
     '-c:v', 'libx264', '-preset', 'slow', '-crf', '19', '-maxrate', '9M', '-bufsize', '18M', '-pix_fmt', 'yuv420p', '-r', str(FPS),
     '-vf', 'scale=1080:1920:flags=lanczos', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out)
 # thumbnail
@@ -29,8 +32,10 @@ if isinstance(cue, (int, float)): t = float(cue)
 elif cue:
     for w in WJ['words']:
         if re.sub(r'[^a-z0-9]', '', w['word'].lower()) == re.sub(r'[^a-z0-9]', '', cue.lower()): t = w['start'] + 0.4; break
-f = min(len(os.listdir(os.path.join(W, 'frames'))) - 1, round(t * FPS))
-run('ffmpeg', '-y', '-hide_banner', '-i', os.path.join(W, 'frames', 'f%05d.jpg' % f), os.path.join(EP, 'thumbnail.png'))
+if SEG: run('ffmpeg', '-y', '-hide_banner', '-ss', '%.3f' % t, '-i', out, '-frames:v', '1', os.path.join(EP, 'thumbnail.png'))
+else:
+    f = min(len(os.listdir(os.path.join(W, 'frames'))) - 1, round(t * FPS))
+    run('ffmpeg', '-y', '-hide_banner', '-i', os.path.join(W, 'frames', 'f%05d.jpg' % f), os.path.join(EP, 'thumbnail.png'))
 r = run('ffmpeg', '-hide_banner', '-i', out, '-af', 'ebur128=peak=true', '-f', 'null', '-').stderr
 print('final.mp4 %.1f MB' % (os.path.getsize(out) / 1e6), '| thumbnail frame', f)
 print('\n'.join(l.strip() for l in r[r.rindex('Summary:'):].splitlines() if re.search(r'I:|Peak:', l)))
