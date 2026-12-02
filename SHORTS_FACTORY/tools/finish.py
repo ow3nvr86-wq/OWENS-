@@ -32,7 +32,8 @@ if isinstance(cue, (int, float)): t = float(cue)
 elif cue:
     for w in WJ['words']:
         if re.sub(r'[^a-z0-9]', '', w['word'].lower()) == re.sub(r'[^a-z0-9]', '', cue.lower()): t = w['start'] + 0.4; break
-if SEG: run('ffmpeg', '-y', '-hide_banner', '-ss', '%.3f' % t, '-i', out, '-frames:v', '1', os.path.join(EP, 'thumbnail.png'))
+if SEG:
+    f = round(t * FPS); run('ffmpeg', '-y', '-hide_banner', '-ss', '%.3f' % t, '-i', out, '-frames:v', '1', os.path.join(EP, 'thumbnail.png'))
 else:
     f = min(len(os.listdir(os.path.join(W, 'frames'))) - 1, round(t * FPS))
     run('ffmpeg', '-y', '-hide_banner', '-i', os.path.join(W, 'frames', 'f%05d.jpg' % f), os.path.join(EP, 'thumbnail.png'))
