@@ -1,0 +1,949 @@
+{
+ "duration": 62.433,
+ "fps": 30,
+ "frames": 1873,
+ "words": [
+  {
+   "word": "I",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.22
+  },
+  {
+   "word": "live",
+   "line": 0,
+   "start": 0.22,
+   "end": 0.38
+  },
+  {
+   "word": "in",
+   "line": 0,
+   "start": 0.38,
+   "end": 0.52
+  },
+  {
+   "word": "a",
+   "line": 0,
+   "start": 0.52,
+   "end": 0.64
+  },
+  {
+   "word": "town",
+   "line": 0,
+   "start": 0.64,
+   "end": 0.88
+  },
+  {
+   "word": "on",
+   "line": 0,
+   "start": 0.88,
+   "end": 1.1
+  },
+  {
+   "word": "the",
+   "line": 0,
+   "start": 1.1,
+   "end": 1.22
+  },
+  {
+   "word": "back",
+   "line": 0,
+   "start": 1.22,
+   "end": 1.46
+  },
+  {
+   "word": "of",
+   "line": 0,
+   "start": 1.46,
+   "end": 1.64
+  },
+  {
+   "word": "a",
+   "line": 0,
+   "start": 1.64,
+   "end": 1.98
+  },
+  {
+   "word": "giant",
+   "line": 0,
+   "start": 1.98,
+   "end": 2.24
+  },
+  {
+   "word": "elephant.",
+   "line": 0,
+   "start": 2.24,
+   "end": 3.18
+  },
+  {
+   "word": "Her",
+   "line": 1,
+   "start": 3.223,
+   "end": 3.32
+  },
+  {
+   "word": "name",
+   "line": 1,
+   "start": 3.32,
+   "end": 3.46
+  },
+  {
+   "word": "is",
+   "line": 1,
+   "start": 3.46,
+   "end": 3.7
+  },
+  {
+   "word": "Big",
+   "line": 1,
+   "start": 3.7,
+   "end": 3.88
+  },
+  {
+   "word": "Mama,",
+   "line": 1,
+   "start": 3.88,
+   "end": 4.16
+  },
+  {
+   "word": "and",
+   "line": 1,
+   "start": 4.16,
+   "end": 4.54
+  },
+  {
+   "word": "she",
+   "line": 1,
+   "start": 4.54,
+   "end": 4.76
+  },
+  {
+   "word": "never,",
+   "line": 1,
+   "start": 4.76,
+   "end": 5.28
+  },
+  {
+   "word": "ever",
+   "line": 1,
+   "start": 5.598,
+   "end": 5.84
+  },
+  {
+   "word": "stops",
+   "line": 1,
+   "start": 5.84,
+   "end": 6.28
+  },
+  {
+   "word": "walking.",
+   "line": 1,
+   "start": 6.28,
+   "end": 7.26
+  },
+  {
+   "word": "Houses,",
+   "line": 2,
+   "start": 7.176,
+   "end": 8.0
+  },
+  {
+   "word": "shops,",
+   "line": 2,
+   "start": 8.0,
+   "end": 8.72
+  },
+  {
+   "word": "even",
+   "line": 2,
+   "start": 8.72,
+   "end": 8.88
+  },
+  {
+   "word": "my",
+   "line": 2,
+   "start": 8.88,
+   "end": 9.1
+  },
+  {
+   "word": "school,",
+   "line": 2,
+   "start": 9.1,
+   "end": 9.82
+  },
+  {
+   "word": "all",
+   "line": 2,
+   "start": 9.823,
+   "end": 10.02
+  },
+  {
+   "word": "tied",
+   "line": 2,
+   "start": 10.02,
+   "end": 10.32
+  },
+  {
+   "word": "onto",
+   "line": 2,
+   "start": 10.32,
+   "end": 10.54
+  },
+  {
+   "word": "her",
+   "line": 2,
+   "start": 10.54,
+   "end": 10.76
+  },
+  {
+   "word": "back.",
+   "line": 2,
+   "start": 10.76,
+   "end": 11.42
+  },
+  {
+   "word": "There's",
+   "line": 3,
+   "start": 11.512,
+   "end": 11.66
+  },
+  {
+   "word": "only",
+   "line": 3,
+   "start": 11.66,
+   "end": 11.88
+  },
+  {
+   "word": "one",
+   "line": 3,
+   "start": 11.88,
+   "end": 12.26
+  },
+  {
+   "word": "rule",
+   "line": 3,
+   "start": 12.26,
+   "end": 12.54
+  },
+  {
+   "word": "in",
+   "line": 3,
+   "start": 12.54,
+   "end": 12.76
+  },
+  {
+   "word": "Trunkton:",
+   "line": 3,
+   "start": 12.76,
+   "end": 13.4
+  },
+  {
+   "word": "never",
+   "line": 3,
+   "start": 13.416,
+   "end": 13.996
+  },
+  {
+   "word": "stop",
+   "line": 3,
+   "start": 13.996,
+   "end": 14.436
+  },
+  {
+   "word": "moving.",
+   "line": 3,
+   "start": 14.436,
+   "end": 14.956
+  },
+  {
+   "word": "Because",
+   "line": 4,
+   "start": 14.956,
+   "end": 15.696
+  },
+  {
+   "word": "something",
+   "line": 4,
+   "start": 15.696,
+   "end": 16.116
+  },
+  {
+   "word": "is",
+   "line": 4,
+   "start": 16.116,
+   "end": 16.576
+  },
+  {
+   "word": "following",
+   "line": 4,
+   "start": 16.576,
+   "end": 16.996
+  },
+  {
+   "word": "us.",
+   "line": 4,
+   "start": 16.996,
+   "end": 17.456
+  },
+  {
+   "word": "The",
+   "line": 5,
+   "start": 17.456,
+   "end": 18.056
+  },
+  {
+   "word": "grown-ups",
+   "line": 5,
+   "start": 18.056,
+   "end": 18.476
+  },
+  {
+   "word": "call",
+   "line": 5,
+   "start": 18.476,
+   "end": 18.796
+  },
+  {
+   "word": "him",
+   "line": 5,
+   "start": 18.796,
+   "end": 19.016
+  },
+  {
+   "word": "Crawlback.",
+   "line": 5,
+   "start": 19.016,
+   "end": 19.756
+  },
+  {
+   "word": "Taller",
+   "line": 5,
+   "start": 20.176,
+   "end": 20.616
+  },
+  {
+   "word": "than",
+   "line": 5,
+   "start": 20.616,
+   "end": 20.736
+  },
+  {
+   "word": "the",
+   "line": 5,
+   "start": 20.736,
+   "end": 20.896
+  },
+  {
+   "word": "trees.",
+   "line": 5,
+   "start": 20.896,
+   "end": 21.256
+  },
+  {
+   "word": "A",
+   "line": 5,
+   "start": 21.256,
+   "end": 21.896
+  },
+  {
+   "word": "huge",
+   "line": 5,
+   "start": 21.896,
+   "end": 22.416
+  },
+  {
+   "word": "square",
+   "line": 5,
+   "start": 22.416,
+   "end": 22.896
+  },
+  {
+   "word": "mouth.",
+   "line": 5,
+   "start": 22.896,
+   "end": 23.316
+  },
+  {
+   "word": "Long",
+   "line": 5,
+   "start": 23.698,
+   "end": 24.016
+  },
+  {
+   "word": "arms",
+   "line": 5,
+   "start": 24.016,
+   "end": 24.476
+  },
+  {
+   "word": "that",
+   "line": 5,
+   "start": 24.476,
+   "end": 24.696
+  },
+  {
+   "word": "drag",
+   "line": 5,
+   "start": 24.696,
+   "end": 25.096
+  },
+  {
+   "word": "through",
+   "line": 5,
+   "start": 25.096,
+   "end": 25.356
+  },
+  {
+   "word": "the",
+   "line": 5,
+   "start": 25.356,
+   "end": 25.536
+  },
+  {
+   "word": "sand.",
+   "line": 5,
+   "start": 25.536,
+   "end": 25.856
+  },
+  {
+   "word": "As",
+   "line": 6,
+   "start": 26.411,
+   "end": 26.525
+  },
+  {
+   "word": "long",
+   "line": 6,
+   "start": 26.525,
+   "end": 26.705
+  },
+  {
+   "word": "as",
+   "line": 6,
+   "start": 26.705,
+   "end": 26.925
+  },
+  {
+   "word": "Big",
+   "line": 6,
+   "start": 26.925,
+   "end": 27.065
+  },
+  {
+   "word": "Mama",
+   "line": 6,
+   "start": 27.065,
+   "end": 27.265
+  },
+  {
+   "word": "keeps",
+   "line": 6,
+   "start": 27.265,
+   "end": 27.545
+  },
+  {
+   "word": "walking,",
+   "line": 6,
+   "start": 27.545,
+   "end": 28.245
+  },
+  {
+   "word": "he",
+   "line": 6,
+   "start": 28.304,
+   "end": 28.425
+  },
+  {
+   "word": "can",
+   "line": 6,
+   "start": 28.425,
+   "end": 28.585
+  },
+  {
+   "word": "never",
+   "line": 6,
+   "start": 28.585,
+   "end": 28.945
+  },
+  {
+   "word": "catch",
+   "line": 6,
+   "start": 28.945,
+   "end": 29.245
+  },
+  {
+   "word": "us.",
+   "line": 6,
+   "start": 29.245,
+   "end": 29.985
+  },
+  {
+   "word": "But",
+   "line": 7,
+   "start": 30.1,
+   "end": 30.205
+  },
+  {
+   "word": "tonight...",
+   "line": 7,
+   "start": 30.205,
+   "end": 31.265
+  },
+  {
+   "word": "Big",
+   "line": 7,
+   "start": 31.401,
+   "end": 31.525
+  },
+  {
+   "word": "Mama",
+   "line": 7,
+   "start": 31.525,
+   "end": 31.785
+  },
+  {
+   "word": "stops.",
+   "line": 7,
+   "start": 31.785,
+   "end": 32.825
+  },
+  {
+   "word": "She's",
+   "line": 8,
+   "start": 32.896,
+   "end": 33.145
+  },
+  {
+   "word": "tired.",
+   "line": 8,
+   "start": 33.145,
+   "end": 34.005
+  },
+  {
+   "word": "She",
+   "line": 8,
+   "start": 34.056,
+   "end": 34.185
+  },
+  {
+   "word": "hasn't",
+   "line": 8,
+   "start": 34.185,
+   "end": 34.465
+  },
+  {
+   "word": "eaten",
+   "line": 8,
+   "start": 34.465,
+   "end": 34.725
+  },
+  {
+   "word": "in",
+   "line": 8,
+   "start": 34.725,
+   "end": 35.005
+  },
+  {
+   "word": "days.",
+   "line": 8,
+   "start": 35.005,
+   "end": 35.905
+  },
+  {
+   "word": "The",
+   "line": 9,
+   "start": 36.029,
+   "end": 36.145
+  },
+  {
+   "word": "bells",
+   "line": 9,
+   "start": 36.145,
+   "end": 36.365
+  },
+  {
+   "word": "ring.",
+   "line": 9,
+   "start": 36.365,
+   "end": 37.165
+  },
+  {
+   "word": "Everyone",
+   "line": 9,
+   "start": 37.23,
+   "end": 37.505
+  },
+  {
+   "word": "runs",
+   "line": 9,
+   "start": 37.505,
+   "end": 37.905
+  },
+  {
+   "word": "to",
+   "line": 9,
+   "start": 37.905,
+   "end": 38.145
+  },
+  {
+   "word": "the",
+   "line": 9,
+   "start": 38.145,
+   "end": 38.265
+  },
+  {
+   "word": "back",
+   "line": 9,
+   "start": 38.265,
+   "end": 38.445
+  },
+  {
+   "word": "wall.",
+   "line": 9,
+   "start": 38.445,
+   "end": 39.005
+  },
+  {
+   "word": "Crawlback",
+   "line": 10,
+   "start": 39.207,
+   "end": 39.717
+  },
+  {
+   "word": "is",
+   "line": 10,
+   "start": 39.717,
+   "end": 39.917
+  },
+  {
+   "word": "coming.",
+   "line": 10,
+   "start": 39.917,
+   "end": 40.957
+  },
+  {
+   "word": "Closer.",
+   "line": 10,
+   "start": 40.756,
+   "end": 41.837
+  },
+  {
+   "word": "And",
+   "line": 10,
+   "start": 41.796,
+   "end": 41.957
+  },
+  {
+   "word": "closer.",
+   "line": 10,
+   "start": 41.957,
+   "end": 42.977
+  },
+  {
+   "word": "So",
+   "line": 11,
+   "start": 43.115,
+   "end": 43.257
+  },
+  {
+   "word": "my",
+   "line": 11,
+   "start": 43.257,
+   "end": 43.377
+  },
+  {
+   "word": "best",
+   "line": 11,
+   "start": 43.377,
+   "end": 43.597
+  },
+  {
+   "word": "friend",
+   "line": 11,
+   "start": 43.597,
+   "end": 43.837
+  },
+  {
+   "word": "Milo",
+   "line": 11,
+   "start": 43.837,
+   "end": 44.117
+  },
+  {
+   "word": "grabs",
+   "line": 11,
+   "start": 44.117,
+   "end": 44.457
+  },
+  {
+   "word": "every",
+   "line": 11,
+   "start": 44.457,
+   "end": 44.997
+  },
+  {
+   "word": "peanut",
+   "line": 11,
+   "start": 44.997,
+   "end": 45.297
+  },
+  {
+   "word": "in",
+   "line": 11,
+   "start": 45.297,
+   "end": 45.497
+  },
+  {
+   "word": "the",
+   "line": 11,
+   "start": 45.497,
+   "end": 45.617
+  },
+  {
+   "word": "peanut",
+   "line": 11,
+   "start": 45.617,
+   "end": 45.837
+  },
+  {
+   "word": "shop...",
+   "line": 11,
+   "start": 45.837,
+   "end": 46.197
+  },
+  {
+   "word": "and",
+   "line": 11,
+   "start": 46.422,
+   "end": 47.317
+  },
+  {
+   "word": "dumps",
+   "line": 11,
+   "start": 47.317,
+   "end": 47.657
+  },
+  {
+   "word": "them",
+   "line": 11,
+   "start": 47.657,
+   "end": 47.917
+  },
+  {
+   "word": "right",
+   "line": 11,
+   "start": 47.917,
+   "end": 48.257
+  },
+  {
+   "word": "in",
+   "line": 11,
+   "start": 48.257,
+   "end": 48.437
+  },
+  {
+   "word": "front",
+   "line": 11,
+   "start": 48.437,
+   "end": 48.577
+  },
+  {
+   "word": "of",
+   "line": 11,
+   "start": 48.577,
+   "end": 48.697
+  },
+  {
+   "word": "her",
+   "line": 11,
+   "start": 48.697,
+   "end": 48.817
+  },
+  {
+   "word": "trunk.",
+   "line": 11,
+   "start": 48.817,
+   "end": 49.597
+  },
+  {
+   "word": "Big",
+   "line": 12,
+   "start": 49.712,
+   "end": 49.857
+  },
+  {
+   "word": "Mama",
+   "line": 12,
+   "start": 49.857,
+   "end": 50.137
+  },
+  {
+   "word": "eats.",
+   "line": 12,
+   "start": 50.137,
+   "end": 50.997
+  },
+  {
+   "word": "Her",
+   "line": 12,
+   "start": 51.013,
+   "end": 51.097
+  },
+  {
+   "word": "ears",
+   "line": 12,
+   "start": 51.097,
+   "end": 51.337
+  },
+  {
+   "word": "go",
+   "line": 12,
+   "start": 51.337,
+   "end": 51.577
+  },
+  {
+   "word": "up.",
+   "line": 12,
+   "start": 51.577,
+   "end": 51.957
+  },
+  {
+   "word": "She",
+   "line": 13,
+   "start": 52.228,
+   "end": 52.362
+  },
+  {
+   "word": "turns",
+   "line": 13,
+   "start": 52.362,
+   "end": 52.622
+  },
+  {
+   "word": "around...",
+   "line": 13,
+   "start": 52.622,
+   "end": 53.582
+  },
+  {
+   "word": "and",
+   "line": 13,
+   "start": 53.76,
+   "end": 53.982
+  },
+  {
+   "word": "charges.",
+   "line": 13,
+   "start": 53.982,
+   "end": 55.562
+  },
+  {
+   "word": "STOMP.",
+   "line": 14,
+   "start": 55.562,
+   "end": 56.402
+  },
+  {
+   "word": "The",
+   "line": 15,
+   "start": 56.414,
+   "end": 56.562
+  },
+  {
+   "word": "whole",
+   "line": 15,
+   "start": 56.562,
+   "end": 56.882
+  },
+  {
+   "word": "town",
+   "line": 15,
+   "start": 56.882,
+   "end": 57.302
+  },
+  {
+   "word": "cheers.",
+   "line": 15,
+   "start": 57.302,
+   "end": 58.462
+  },
+  {
+   "word": "Then",
+   "line": 16,
+   "start": 58.485,
+   "end": 58.722
+  },
+  {
+   "word": "I",
+   "line": 16,
+   "start": 58.722,
+   "end": 58.862
+  },
+  {
+   "word": "look",
+   "line": 16,
+   "start": 58.862,
+   "end": 58.962
+  },
+  {
+   "word": "out",
+   "line": 16,
+   "start": 58.962,
+   "end": 59.122
+  },
+  {
+   "word": "the",
+   "line": 16,
+   "start": 59.122,
+   "end": 59.262
+  },
+  {
+   "word": "back",
+   "line": 16,
+   "start": 59.262,
+   "end": 59.502
+  },
+  {
+   "word": "again...",
+   "line": 16,
+   "start": 59.502,
+   "end": 60.362
+  },
+  {
+   "word": "and",
+   "line": 17,
+   "start": 60.394,
+   "end": 60.542
+  },
+  {
+   "word": "there",
+   "line": 17,
+   "start": 60.542,
+   "end": 60.722
+  },
+  {
+   "word": "are",
+   "line": 17,
+   "start": 60.722,
+   "end": 60.942
+  },
+  {
+   "word": "a",
+   "line": 17,
+   "start": 60.942,
+   "end": 61.122
+  },
+  {
+   "word": "hundred",
+   "line": 17,
+   "start": 61.122,
+   "end": 61.422
+  },
+  {
+   "word": "more.",
+   "line": 17,
+   "start": 61.422,
+   "end": 62.422
+  }
+ ]
+}
