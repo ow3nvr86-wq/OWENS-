@@ -259,10 +259,27 @@ def scrape(d=2.0):                       # knuckles dragging on asphalt: rough b
 def powerdown(d=1.6):                    # the town's power failing: a falling hum and a thunk
     t = t_(d); f = 120 * np.exp(-t * 1.4) + 25; x = np.sin(2 * np.pi * np.cumsum(f) / SR) * env(len(t), 0.01, 0.4) * 0.6
     x[:int(0.25 * SR)] += lp(noise(0.25), 200) * np.exp(-t_(0.25) * 12) * 1.5; return x
+def trumpet(d=1.6):                      # an elephant trumpet: a brassy, buzzy tone that leaps up, wavers and falls, with breath noise
+    t = t_(d); f = 330 + 420 * np.clip(t / 0.18, 0, 1) - 260 * np.clip((t - 0.9) / (d - 0.9), 0, 1) + 25 * np.sin(2 * np.pi * 9 * t)
+    ph = 2 * np.pi * np.cumsum(f) / SR; x = sum(np.sin(ph * k) / k ** 0.7 for k in range(1, 14))
+    x = np.tanh(x * 1.6) * 0.5 + bp(noise(d), 1200, 4000) * 0.12
+    return x * env(len(t), 0.03, 0.35)
+def cheer(d=2.0):                        # a small crowd cheering: many voices rising, with clapping
+    out = np.zeros(int(d * SR))
+    for k in range(16):
+        f0 = 180 + rng.random() * 220; dd = d * rng.uniform(0.6, 0.95)
+        put(out, voiceish(f0, dd, [(750, 220, 1), (1250, 300, 0.6), (2600, 400, 0.2)], 6 + rng.random() * 3) * 0.3, rng.random() * 0.25)
+    for k in range(int(d * 14)): put(out, bp(noise(0.03), 1200, 5000) * np.exp(-t_(0.03) * 90) * 0.5, rng.random() * (d - 0.05))
+    return out * env(len(out), 0.08, 0.5)
+def pour(d=2.0):                         # lots of peanuts rattling and pattering down: tiny dry clicks that thicken then thin out
+    out = np.zeros(int(d * SR)); n = int(d * 70)
+    for k in range(n):
+        at = d * (rng.random() ** 0.8); put(out, bp(noise(0.012), 2000, 7000) * np.exp(-t_(0.012) * 300) * rng.uniform(0.3, 0.9), at)
+    return out * env(len(out), 0.05, 0.4)
 SFX = dict(whoosh=whoosh, boing=boing, knock=knock, ting=ting, gulp=gulp, tada=tada, sting=sting, fuse=fuse, volley=volley, boom=boom,
            charge=charge, scramble=scramble, sneeze=sneeze, drums=drums, march=march_steps, pop=pop,
            siren=siren, engine=engine, skid=skid, punch=punch, scratch=scratch, spawn=spawn, crash=crash, cuffs=cuffs,
-           wind=wind, crackle=crackle, alarm=alarm, slam=slam, slams=slams, lock=locks, beep=beep, counter=counter, glitch=glitch, creak=creak, hum=hum, gust=gust, rumble=rumble, spin=spin, tick=tick, bell=bell, squeak=squeak, thud=thud, sniff=sniff, chew=chew, doorknock=doorknock, buzz=buzz, scrape=scrape, powerdown=powerdown)
+           wind=wind, crackle=crackle, alarm=alarm, slam=slam, slams=slams, lock=locks, beep=beep, counter=counter, glitch=glitch, creak=creak, hum=hum, gust=gust, rumble=rumble, spin=spin, tick=tick, bell=bell, squeak=squeak, thud=thud, sniff=sniff, chew=chew, doorknock=doorknock, buzz=buzz, scrape=scrape, powerdown=powerdown, trumpet=trumpet, cheer=cheer, pour=pour)
 
 M = S.get('music', {})
 if M.get('segments'):                                                    # several cues: [{style, bpm, from, to, gain}] (seconds), short fades
