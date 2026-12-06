@@ -276,10 +276,33 @@ def pour(d=2.0):                         # lots of peanuts rattling and patterin
     for k in range(n):
         at = d * (rng.random() ** 0.8); put(out, bp(noise(0.012), 2000, 7000) * np.exp(-t_(0.012) * 300) * rng.uniform(0.3, 0.9), at)
     return out * env(len(out), 0.05, 0.4)
+def thunder(d=3.0):                      # a lightning crack (bright noise burst) rolling into a long low rumble
+    t = t_(d); crack = hp(noise(d), 1500) * np.exp(-t * 18) * 1.2
+    roll = lp(noise(d), 180, 3) * 3.0 * (0.6 + 0.4 * np.sin(2 * np.pi * 1.7 * t + 1)) * env(len(t), 0.05, 1.2)
+    return (crack + roll) * env(len(t), 0.002, 0.6)
+def rain(d=6.0):                         # steady rain: soft band noise with fine random drops
+    t = t_(d); x = bp(noise(d), 600, 6000) * 0.35 + bp(noise(d), 2000, 8000) * (rng.random(len(t)) > 0.996) * 1.5
+    return x * env(len(t), 0.6, 0.8)
+def inflate(d=2.6):                      # a big balloon pumped up: pump chuffs over a rising rubbery stretch tone
+    t = t_(d); f = 90 + 260 * (t / d) ** 1.3 + 8 * np.sin(2 * np.pi * 7 * t)
+    tone = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.35 + np.sin(4 * np.pi * np.cumsum(f) / SR) * 0.12
+    chuff = bp(noise(d), 400, 2500) * (np.sin(2 * np.pi * 5.0 * t) > 0.6) * 0.5
+    return (lp(tone, 1800) + chuff) * env(len(t), 0.1, 0.3)
+def chomp(d=1.0):                        # a colossal jaw snapping shut: teeth clack over a deep body thump
+    t = t_(d); clack = bp(noise(d), 1500, 5000) * np.exp(-t * 60) * 1.4
+    body = np.sin(2 * np.pi * np.cumsum(60 * (1 + np.exp(-t * 20))) / SR) * np.exp(-t * 5) * 1.2
+    return clack + body + lp(noise(d), 300) * np.exp(-t * 7) * 0.6
+def scream(d=1.6):                       # a crowd screaming: high voices sliding up, with breath
+    out = np.zeros(int(d * SR))
+    for k in range(12):
+        f0 = 380 + rng.random() * 360; dd = d * rng.uniform(0.6, 0.95)
+        put(out, voiceish(f0, dd, [(900, 250, 1), (1600, 350, 0.7), (3000, 500, 0.3)], 7 + rng.random() * 4) * 0.28, rng.random() * 0.15)
+    return out * env(len(out), 0.04, 0.5)
 SFX = dict(whoosh=whoosh, boing=boing, knock=knock, ting=ting, gulp=gulp, tada=tada, sting=sting, fuse=fuse, volley=volley, boom=boom,
            charge=charge, scramble=scramble, sneeze=sneeze, drums=drums, march=march_steps, pop=pop,
            siren=siren, engine=engine, skid=skid, punch=punch, scratch=scratch, spawn=spawn, crash=crash, cuffs=cuffs,
-           wind=wind, crackle=crackle, alarm=alarm, slam=slam, slams=slams, lock=locks, beep=beep, counter=counter, glitch=glitch, creak=creak, hum=hum, gust=gust, rumble=rumble, spin=spin, tick=tick, bell=bell, squeak=squeak, thud=thud, sniff=sniff, chew=chew, doorknock=doorknock, buzz=buzz, scrape=scrape, powerdown=powerdown, trumpet=trumpet, cheer=cheer, pour=pour)
+           wind=wind, crackle=crackle, alarm=alarm, slam=slam, slams=slams, lock=locks, beep=beep, counter=counter, glitch=glitch, creak=creak, hum=hum, gust=gust, rumble=rumble, spin=spin, tick=tick, bell=bell, squeak=squeak, thud=thud, sniff=sniff, chew=chew, doorknock=doorknock, buzz=buzz, scrape=scrape, powerdown=powerdown, trumpet=trumpet, cheer=cheer, pour=pour,
+           thunder=thunder, rain=rain, inflate=inflate, chomp=chomp, scream=scream)
 
 M = S.get('music', {})
 if M.get('segments'):                                                    # several cues: [{style, bpm, from, to, gain}] (seconds), short fades
