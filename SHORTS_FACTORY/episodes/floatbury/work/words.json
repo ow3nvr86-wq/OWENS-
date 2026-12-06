@@ -1,0 +1,943 @@
+{
+ "duration": 61.727,
+ "fps": 30,
+ "frames": 1852,
+ "words": [
+  {
+   "word": "I",
+   "line": 0,
+   "start": 0.0,
+   "end": 0.2
+  },
+  {
+   "word": "live",
+   "line": 0,
+   "start": 0.2,
+   "end": 0.36
+  },
+  {
+   "word": "in",
+   "line": 0,
+   "start": 0.36,
+   "end": 0.52
+  },
+  {
+   "word": "a",
+   "line": 0,
+   "start": 0.52,
+   "end": 0.68
+  },
+  {
+   "word": "town",
+   "line": 0,
+   "start": 0.68,
+   "end": 0.88
+  },
+  {
+   "word": "that",
+   "line": 0,
+   "start": 0.88,
+   "end": 1.1
+  },
+  {
+   "word": "floats",
+   "line": 0,
+   "start": 1.1,
+   "end": 1.44
+  },
+  {
+   "word": "above",
+   "line": 0,
+   "start": 1.44,
+   "end": 1.84
+  },
+  {
+   "word": "the",
+   "line": 0,
+   "start": 1.84,
+   "end": 2.06
+  },
+  {
+   "word": "clouds.",
+   "line": 0,
+   "start": 2.06,
+   "end": 2.96
+  },
+  {
+   "word": "It's",
+   "line": 1,
+   "start": 3.008,
+   "end": 3.18
+  },
+  {
+   "word": "called",
+   "line": 1,
+   "start": 3.18,
+   "end": 3.4
+  },
+  {
+   "word": "Floatbury,",
+   "line": 1,
+   "start": 3.4,
+   "end": 4.22
+  },
+  {
+   "word": "and",
+   "line": 1,
+   "start": 4.22,
+   "end": 4.26
+  },
+  {
+   "word": "it's",
+   "line": 1,
+   "start": 4.26,
+   "end": 4.48
+  },
+  {
+   "word": "held",
+   "line": 1,
+   "start": 4.48,
+   "end": 4.6
+  },
+  {
+   "word": "up",
+   "line": 1,
+   "start": 4.6,
+   "end": 4.8
+  },
+  {
+   "word": "by",
+   "line": 1,
+   "start": 4.8,
+   "end": 5.04
+  },
+  {
+   "word": "ten",
+   "line": 1,
+   "start": 5.04,
+   "end": 5.52
+  },
+  {
+   "word": "thousand",
+   "line": 1,
+   "start": 5.52,
+   "end": 6.0
+  },
+  {
+   "word": "balloons.",
+   "line": 1,
+   "start": 6.0,
+   "end": 7.02
+  },
+  {
+   "word": "Houses,",
+   "line": 2,
+   "start": 6.968,
+   "end": 7.74
+  },
+  {
+   "word": "shops,",
+   "line": 2,
+   "start": 7.74,
+   "end": 8.36
+  },
+  {
+   "word": "even",
+   "line": 2,
+   "start": 8.36,
+   "end": 8.54
+  },
+  {
+   "word": "my",
+   "line": 2,
+   "start": 8.54,
+   "end": 8.78
+  },
+  {
+   "word": "school,",
+   "line": 2,
+   "start": 8.78,
+   "end": 9.44
+  },
+  {
+   "word": "all",
+   "line": 2,
+   "start": 9.445,
+   "end": 9.62
+  },
+  {
+   "word": "tied",
+   "line": 2,
+   "start": 9.62,
+   "end": 9.9
+  },
+  {
+   "word": "on",
+   "line": 2,
+   "start": 9.9,
+   "end": 10.1
+  },
+  {
+   "word": "with",
+   "line": 2,
+   "start": 10.1,
+   "end": 10.26
+  },
+  {
+   "word": "string.",
+   "line": 2,
+   "start": 10.26,
+   "end": 11.16
+  },
+  {
+   "word": "There's",
+   "line": 3,
+   "start": 11.189,
+   "end": 11.34
+  },
+  {
+   "word": "only",
+   "line": 3,
+   "start": 11.34,
+   "end": 11.56
+  },
+  {
+   "word": "one",
+   "line": 3,
+   "start": 11.56,
+   "end": 11.9
+  },
+  {
+   "word": "rule",
+   "line": 3,
+   "start": 11.9,
+   "end": 12.18
+  },
+  {
+   "word": "in",
+   "line": 3,
+   "start": 12.18,
+   "end": 12.44
+  },
+  {
+   "word": "Floatbury:",
+   "line": 3,
+   "start": 12.44,
+   "end": 13.18
+  },
+  {
+   "word": "never",
+   "line": 3,
+   "start": 13.205,
+   "end": 13.865
+  },
+  {
+   "word": "pop",
+   "line": 3,
+   "start": 13.865,
+   "end": 14.185
+  },
+  {
+   "word": "a",
+   "line": 3,
+   "start": 14.185,
+   "end": 14.365
+  },
+  {
+   "word": "balloon.",
+   "line": 3,
+   "start": 14.365,
+   "end": 14.685
+  },
+  {
+   "word": "Because",
+   "line": 4,
+   "start": 14.685,
+   "end": 15.425
+  },
+  {
+   "word": "something",
+   "line": 4,
+   "start": 15.425,
+   "end": 15.885
+  },
+  {
+   "word": "lives",
+   "line": 4,
+   "start": 15.885,
+   "end": 16.405
+  },
+  {
+   "word": "under",
+   "line": 4,
+   "start": 16.405,
+   "end": 16.805
+  },
+  {
+   "word": "the",
+   "line": 4,
+   "start": 16.805,
+   "end": 17.005
+  },
+  {
+   "word": "clouds.",
+   "line": 4,
+   "start": 17.005,
+   "end": 17.465
+  },
+  {
+   "word": "The",
+   "line": 5,
+   "start": 17.465,
+   "end": 18.105
+  },
+  {
+   "word": "grown-ups",
+   "line": 5,
+   "start": 18.105,
+   "end": 18.485
+  },
+  {
+   "word": "call",
+   "line": 5,
+   "start": 18.485,
+   "end": 18.805
+  },
+  {
+   "word": "it",
+   "line": 5,
+   "start": 18.805,
+   "end": 19.065
+  },
+  {
+   "word": "the",
+   "line": 5,
+   "start": 19.065,
+   "end": 19.325
+  },
+  {
+   "word": "Gulper.",
+   "line": 5,
+   "start": 19.325,
+   "end": 19.905
+  },
+  {
+   "word": "A",
+   "line": 5,
+   "start": 20.311,
+   "end": 20.405
+  },
+  {
+   "word": "mouth",
+   "line": 5,
+   "start": 20.405,
+   "end": 20.685
+  },
+  {
+   "word": "as",
+   "line": 5,
+   "start": 20.685,
+   "end": 21.025
+  },
+  {
+   "word": "big",
+   "line": 5,
+   "start": 21.025,
+   "end": 21.365
+  },
+  {
+   "word": "as",
+   "line": 5,
+   "start": 21.365,
+   "end": 21.505
+  },
+  {
+   "word": "a",
+   "line": 5,
+   "start": 21.505,
+   "end": 21.685
+  },
+  {
+   "word": "lake.",
+   "line": 5,
+   "start": 21.685,
+   "end": 22.065
+  },
+  {
+   "word": "Always",
+   "line": 5,
+   "start": 22.441,
+   "end": 22.825
+  },
+  {
+   "word": "open.",
+   "line": 5,
+   "start": 22.825,
+   "end": 23.285
+  },
+  {
+   "word": "Always",
+   "line": 5,
+   "start": 23.638,
+   "end": 23.905
+  },
+  {
+   "word": "waiting",
+   "line": 5,
+   "start": 23.905,
+   "end": 24.385
+  },
+  {
+   "word": "for",
+   "line": 5,
+   "start": 24.385,
+   "end": 24.665
+  },
+  {
+   "word": "something",
+   "line": 5,
+   "start": 24.665,
+   "end": 24.985
+  },
+  {
+   "word": "to",
+   "line": 5,
+   "start": 24.985,
+   "end": 25.205
+  },
+  {
+   "word": "fall.",
+   "line": 5,
+   "start": 25.205,
+   "end": 25.545
+  },
+  {
+   "word": "But",
+   "line": 6,
+   "start": 26.112,
+   "end": 26.212
+  },
+  {
+   "word": "tonight,",
+   "line": 6,
+   "start": 26.212,
+   "end": 26.952
+  },
+  {
+   "word": "a",
+   "line": 6,
+   "start": 26.888,
+   "end": 27.052
+  },
+  {
+   "word": "storm",
+   "line": 6,
+   "start": 27.052,
+   "end": 27.412
+  },
+  {
+   "word": "hits.",
+   "line": 6,
+   "start": 27.412,
+   "end": 28.291
+  },
+  {
+   "word": "Lightning.",
+   "line": 7,
+   "start": 28.173,
+   "end": 28.972
+  },
+  {
+   "word": "Pop.",
+   "line": 7,
+   "start": 28.987,
+   "end": 29.332
+  },
+  {
+   "word": "Pop.",
+   "line": 7,
+   "start": 29.412,
+   "end": 29.832
+  },
+  {
+   "word": "Pop.",
+   "line": 7,
+   "start": 29.822,
+   "end": 30.252
+  },
+  {
+   "word": "One",
+   "line": 7,
+   "start": 30.431,
+   "end": 30.672
+  },
+  {
+   "word": "by",
+   "line": 7,
+   "start": 30.672,
+   "end": 30.852
+  },
+  {
+   "word": "one,",
+   "line": 7,
+   "start": 30.852,
+   "end": 31.452
+  },
+  {
+   "word": "the",
+   "line": 7,
+   "start": 31.452,
+   "end": 31.532
+  },
+  {
+   "word": "balloons",
+   "line": 7,
+   "start": 31.532,
+   "end": 31.872
+  },
+  {
+   "word": "burst.",
+   "line": 7,
+   "start": 31.872,
+   "end": 32.831
+  },
+  {
+   "word": "The",
+   "line": 8,
+   "start": 32.903,
+   "end": 32.992
+  },
+  {
+   "word": "whole",
+   "line": 8,
+   "start": 32.992,
+   "end": 33.252
+  },
+  {
+   "word": "town",
+   "line": 8,
+   "start": 33.252,
+   "end": 33.572
+  },
+  {
+   "word": "starts",
+   "line": 8,
+   "start": 33.572,
+   "end": 33.892
+  },
+  {
+   "word": "sinking.",
+   "line": 8,
+   "start": 33.892,
+   "end": 34.772
+  },
+  {
+   "word": "Down",
+   "line": 9,
+   "start": 34.826,
+   "end": 35.092
+  },
+  {
+   "word": "through",
+   "line": 9,
+   "start": 35.092,
+   "end": 35.371
+  },
+  {
+   "word": "the",
+   "line": 9,
+   "start": 35.371,
+   "end": 35.552
+  },
+  {
+   "word": "clouds.",
+   "line": 9,
+   "start": 35.552,
+   "end": 36.392
+  },
+  {
+   "word": "The",
+   "line": 9,
+   "start": 36.414,
+   "end": 36.552
+  },
+  {
+   "word": "Gulper",
+   "line": 9,
+   "start": 36.552,
+   "end": 37.011
+  },
+  {
+   "word": "opens",
+   "line": 9,
+   "start": 37.011,
+   "end": 37.511
+  },
+  {
+   "word": "wide.",
+   "line": 9,
+   "start": 37.511,
+   "end": 38.291
+  },
+  {
+   "word": "Everyone",
+   "line": 10,
+   "start": 38.464,
+   "end": 38.941
+  },
+  {
+   "word": "screams.",
+   "line": 10,
+   "start": 38.941,
+   "end": 40.021
+  },
+  {
+   "word": "So",
+   "line": 11,
+   "start": 40.093,
+   "end": 40.221
+  },
+  {
+   "word": "my",
+   "line": 11,
+   "start": 40.221,
+   "end": 40.381
+  },
+  {
+   "word": "sister",
+   "line": 11,
+   "start": 40.381,
+   "end": 40.681
+  },
+  {
+   "word": "Tilly",
+   "line": 11,
+   "start": 40.681,
+   "end": 41.021
+  },
+  {
+   "word": "runs",
+   "line": 11,
+   "start": 41.021,
+   "end": 41.361
+  },
+  {
+   "word": "to",
+   "line": 11,
+   "start": 41.361,
+   "end": 41.621
+  },
+  {
+   "word": "the",
+   "line": 11,
+   "start": 41.621,
+   "end": 41.721
+  },
+  {
+   "word": "balloon",
+   "line": 11,
+   "start": 41.721,
+   "end": 41.961
+  },
+  {
+   "word": "factory,",
+   "line": 11,
+   "start": 41.961,
+   "end": 42.721
+  },
+  {
+   "word": "turns",
+   "line": 11,
+   "start": 42.704,
+   "end": 42.881
+  },
+  {
+   "word": "every",
+   "line": 11,
+   "start": 42.881,
+   "end": 43.361
+  },
+  {
+   "word": "pump",
+   "line": 11,
+   "start": 43.361,
+   "end": 43.601
+  },
+  {
+   "word": "on",
+   "line": 11,
+   "start": 43.601,
+   "end": 43.821
+  },
+  {
+   "word": "full...",
+   "line": 11,
+   "start": 43.821,
+   "end": 44.461
+  },
+  {
+   "word": "and",
+   "line": 11,
+   "start": 44.59,
+   "end": 44.721
+  },
+  {
+   "word": "blows",
+   "line": 11,
+   "start": 44.721,
+   "end": 44.981
+  },
+  {
+   "word": "the",
+   "line": 11,
+   "start": 44.981,
+   "end": 45.261
+  },
+  {
+   "word": "biggest",
+   "line": 11,
+   "start": 45.261,
+   "end": 45.721
+  },
+  {
+   "word": "balloon",
+   "line": 11,
+   "start": 45.721,
+   "end": 46.201
+  },
+  {
+   "word": "anyone",
+   "line": 11,
+   "start": 46.201,
+   "end": 46.661
+  },
+  {
+   "word": "has",
+   "line": 11,
+   "start": 46.661,
+   "end": 47.041
+  },
+  {
+   "word": "ever",
+   "line": 11,
+   "start": 47.041,
+   "end": 47.441
+  },
+  {
+   "word": "seen.",
+   "line": 11,
+   "start": 47.441,
+   "end": 48.201
+  },
+  {
+   "word": "It",
+   "line": 12,
+   "start": 48.304,
+   "end": 48.441
+  },
+  {
+   "word": "pulls",
+   "line": 12,
+   "start": 48.441,
+   "end": 48.641
+  },
+  {
+   "word": "us",
+   "line": 12,
+   "start": 48.641,
+   "end": 48.861
+  },
+  {
+   "word": "up.",
+   "line": 12,
+   "start": 48.861,
+   "end": 49.521
+  },
+  {
+   "word": "Higher.",
+   "line": 12,
+   "start": 49.463,
+   "end": 49.821
+  },
+  {
+   "word": "And",
+   "line": 12,
+   "start": 50.253,
+   "end": 50.421
+  },
+  {
+   "word": "higher.",
+   "line": 12,
+   "start": 50.421,
+   "end": 51.161
+  },
+  {
+   "word": "We",
+   "line": 13,
+   "start": 51.3,
+   "end": 51.434
+  },
+  {
+   "word": "burst",
+   "line": 13,
+   "start": 51.434,
+   "end": 51.814
+  },
+  {
+   "word": "out",
+   "line": 13,
+   "start": 51.814,
+   "end": 52.114
+  },
+  {
+   "word": "above",
+   "line": 13,
+   "start": 52.114,
+   "end": 52.314
+  },
+  {
+   "word": "the",
+   "line": 13,
+   "start": 52.314,
+   "end": 52.554
+  },
+  {
+   "word": "clouds,",
+   "line": 13,
+   "start": 52.554,
+   "end": 52.834
+  },
+  {
+   "word": "and",
+   "line": 13,
+   "start": 52.834,
+   "end": 53.114
+  },
+  {
+   "word": "the",
+   "line": 13,
+   "start": 53.114,
+   "end": 53.294
+  },
+  {
+   "word": "whole",
+   "line": 13,
+   "start": 53.294,
+   "end": 53.614
+  },
+  {
+   "word": "town",
+   "line": 13,
+   "start": 53.614,
+   "end": 54.074
+  },
+  {
+   "word": "cheers.",
+   "line": 13,
+   "start": 54.074,
+   "end": 55.214
+  },
+  {
+   "word": "Then",
+   "line": 14,
+   "start": 55.312,
+   "end": 55.594
+  },
+  {
+   "word": "the",
+   "line": 14,
+   "start": 55.594,
+   "end": 56.014
+  },
+  {
+   "word": "moon",
+   "line": 14,
+   "start": 56.014,
+   "end": 56.254
+  },
+  {
+   "word": "goes",
+   "line": 14,
+   "start": 56.254,
+   "end": 56.554
+  },
+  {
+   "word": "dark.",
+   "line": 14,
+   "start": 56.554,
+   "end": 57.234
+  },
+  {
+   "word": "I",
+   "line": 15,
+   "start": 57.451,
+   "end": 57.574
+  },
+  {
+   "word": "look",
+   "line": 15,
+   "start": 57.574,
+   "end": 57.734
+  },
+  {
+   "word": "up...",
+   "line": 15,
+   "start": 57.734,
+   "end": 58.014
+  },
+  {
+   "word": "and",
+   "line": 16,
+   "start": 58.498,
+   "end": 58.574
+  },
+  {
+   "word": "something",
+   "line": 16,
+   "start": 58.574,
+   "end": 58.974
+  },
+  {
+   "word": "up",
+   "line": 16,
+   "start": 58.974,
+   "end": 59.254
+  },
+  {
+   "word": "there",
+   "line": 16,
+   "start": 59.254,
+   "end": 59.574
+  },
+  {
+   "word": "is",
+   "line": 16,
+   "start": 59.574,
+   "end": 59.834
+  },
+  {
+   "word": "reaching",
+   "line": 16,
+   "start": 59.834,
+   "end": 60.234
+  },
+  {
+   "word": "for",
+   "line": 16,
+   "start": 60.234,
+   "end": 60.574
+  },
+  {
+   "word": "our",
+   "line": 16,
+   "start": 60.574,
+   "end": 60.734
+  },
+  {
+   "word": "strings.",
+   "line": 16,
+   "start": 60.734,
+   "end": 61.714
+  }
+ ]
+}
